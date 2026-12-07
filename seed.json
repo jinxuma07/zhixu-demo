@@ -1,0 +1,1820 @@
+{
+  "version": 1,
+  "demoGradeRevision": 2,
+  "previousGradeScores": {
+    "CS201:20240001": [
+      62,
+      50,
+      48
+    ],
+    "CS201:20240004": [
+      63,
+      83,
+      99
+    ],
+    "CS201:20240013": [
+      66,
+      82,
+      96
+    ],
+    "CS101:20240001": [
+      69,
+      59,
+      53
+    ],
+    "CS101:20240004": [
+      70,
+      92,
+      52
+    ],
+    "CS101:20240013": [
+      73,
+      91,
+      49
+    ],
+    "CS301:20240001": [
+      76,
+      68,
+      58
+    ],
+    "CS301:20240004": [
+      77,
+      51,
+      57
+    ],
+    "CS301:20240013": [
+      80,
+      50,
+      54
+    ]
+  },
+  "students": [
+    {
+      "id": "20240001",
+      "name": "林知夏",
+      "className": "计算机2401",
+      "email": "student1@example.invalid",
+      "phone": "13800000001",
+      "status": "在读"
+    },
+    {
+      "id": "20240002",
+      "name": "陈一鸣",
+      "className": "计算机2401",
+      "email": "student2@example.invalid",
+      "phone": "13800000002",
+      "status": "在读"
+    },
+    {
+      "id": "20240003",
+      "name": "周予安",
+      "className": "计算机2401",
+      "email": "student3@example.invalid",
+      "phone": "13800000003",
+      "status": "在读"
+    },
+    {
+      "id": "20240004",
+      "name": "王思远",
+      "className": "计算机2401",
+      "email": "student4@example.invalid",
+      "phone": "13800000004",
+      "status": "在读"
+    },
+    {
+      "id": "20240005",
+      "name": "李沐晴",
+      "className": "计算机2401",
+      "email": "student5@example.invalid",
+      "phone": "13800000005",
+      "status": "在读"
+    },
+    {
+      "id": "20240006",
+      "name": "张书宁",
+      "className": "计算机2401",
+      "email": "student6@example.invalid",
+      "phone": "13800000006",
+      "status": "在读"
+    },
+    {
+      "id": "20240007",
+      "name": "刘奕辰",
+      "className": "计算机2401",
+      "email": "student7@example.invalid",
+      "phone": "13800000007",
+      "status": "在读"
+    },
+    {
+      "id": "20240008",
+      "name": "赵星禾",
+      "className": "计算机2401",
+      "email": "student8@example.invalid",
+      "phone": "13800000008",
+      "status": "在读"
+    },
+    {
+      "id": "20240009",
+      "name": "黄嘉言",
+      "className": "计算机2401",
+      "email": "student9@example.invalid",
+      "phone": "13800000009",
+      "status": "在读"
+    },
+    {
+      "id": "20240010",
+      "name": "吴可欣",
+      "className": "计算机2401",
+      "email": "student10@example.invalid",
+      "phone": "13800000010",
+      "status": "在读"
+    },
+    {
+      "id": "20240011",
+      "name": "徐景行",
+      "className": "计算机2401",
+      "email": "student11@example.invalid",
+      "phone": "13800000011",
+      "status": "在读"
+    },
+    {
+      "id": "20240012",
+      "name": "孙若溪",
+      "className": "计算机2401",
+      "email": "student12@example.invalid",
+      "phone": "13800000012",
+      "status": "在读"
+    },
+    {
+      "id": "20240013",
+      "name": "胡明轩",
+      "className": "计算机2401",
+      "email": "student13@example.invalid",
+      "phone": "13800000013",
+      "status": "在读"
+    },
+    {
+      "id": "20240014",
+      "name": "朱清越",
+      "className": "计算机2401",
+      "email": "student14@example.invalid",
+      "phone": "13800000014",
+      "status": "在读"
+    },
+    {
+      "id": "20240015",
+      "name": "高以宁",
+      "className": "计算机2401",
+      "email": "student15@example.invalid",
+      "phone": "13800000015",
+      "status": "在读"
+    },
+    {
+      "id": "20240016",
+      "name": "何子墨",
+      "className": "计算机2401",
+      "email": "student16@example.invalid",
+      "phone": "13800000016",
+      "status": "在读"
+    },
+    {
+      "id": "20240017",
+      "name": "郭雨桐",
+      "className": "计算机2401",
+      "email": "student17@example.invalid",
+      "phone": "13800000017",
+      "status": "在读"
+    },
+    {
+      "id": "20240018",
+      "name": "罗承宇",
+      "className": "计算机2401",
+      "email": "student18@example.invalid",
+      "phone": "13800000018",
+      "status": "在读"
+    },
+    {
+      "id": "20240019",
+      "name": "郑念慈",
+      "className": "计算机2401",
+      "email": "student19@example.invalid",
+      "phone": "13800000019",
+      "status": "在读"
+    },
+    {
+      "id": "20240020",
+      "name": "梁昱航",
+      "className": "计算机2401",
+      "email": "student20@example.invalid",
+      "phone": "13800000020",
+      "status": "在读"
+    },
+    {
+      "id": "20240021",
+      "name": "谢云舒",
+      "className": "软件工程2402",
+      "email": "student21@example.invalid",
+      "phone": "13800000021",
+      "status": "在读"
+    },
+    {
+      "id": "20240022",
+      "name": "宋亦凡",
+      "className": "软件工程2402",
+      "email": "student22@example.invalid",
+      "phone": "13800000022",
+      "status": "在读"
+    },
+    {
+      "id": "20240023",
+      "name": "唐语乔",
+      "className": "软件工程2402",
+      "email": "student23@example.invalid",
+      "phone": "13800000023",
+      "status": "在读"
+    },
+    {
+      "id": "20240024",
+      "name": "许泽楷",
+      "className": "软件工程2402",
+      "email": "student24@example.invalid",
+      "phone": "13800000024",
+      "status": "在读"
+    },
+    {
+      "id": "20240025",
+      "name": "韩舒然",
+      "className": "软件工程2402",
+      "email": "student25@example.invalid",
+      "phone": "13800000025",
+      "status": "在读"
+    },
+    {
+      "id": "20240026",
+      "name": "冯锦程",
+      "className": "软件工程2402",
+      "email": "student26@example.invalid",
+      "phone": "13800000026",
+      "status": "在读"
+    },
+    {
+      "id": "20240027",
+      "name": "邓芷涵",
+      "className": "软件工程2402",
+      "email": "student27@example.invalid",
+      "phone": "13800000027",
+      "status": "在读"
+    },
+    {
+      "id": "20240028",
+      "name": "曹天佑",
+      "className": "软件工程2402",
+      "email": "student28@example.invalid",
+      "phone": "13800000028",
+      "status": "在读"
+    },
+    {
+      "id": "20240029",
+      "name": "彭安澜",
+      "className": "软件工程2402",
+      "email": "student29@example.invalid",
+      "phone": "13800000029",
+      "status": "在读"
+    },
+    {
+      "id": "20240030",
+      "name": "曾思齐",
+      "className": "软件工程2402",
+      "email": "student30@example.invalid",
+      "phone": "13800000030",
+      "status": "在读"
+    }
+  ],
+  "teachers": [
+    {
+      "id": "T001",
+      "name": "陈明",
+      "title": "教授",
+      "department": "计算机学院",
+      "email": "teacher1@example.invalid",
+      "rating": 4.9
+    },
+    {
+      "id": "T002",
+      "name": "李文静",
+      "title": "副教授",
+      "department": "计算机学院",
+      "email": "teacher2@example.invalid",
+      "rating": 4.8
+    },
+    {
+      "id": "T003",
+      "name": "王宇航",
+      "title": "讲师",
+      "department": "计算机学院",
+      "email": "teacher3@example.invalid",
+      "rating": 4.7
+    }
+  ],
+  "courses": [
+    {
+      "id": "CS201",
+      "name": "数据结构",
+      "credits": 4,
+      "teacherIds": [
+        "T001",
+        "T002",
+        "T003"
+      ],
+      "studentIds": [
+        "20240001",
+        "20240002",
+        "20240003",
+        "20240004",
+        "20240005",
+        "20240006",
+        "20240007",
+        "20240008",
+        "20240009",
+        "20240010",
+        "20240011",
+        "20240012",
+        "20240013",
+        "20240014",
+        "20240015",
+        "20240016",
+        "20240017",
+        "20240018",
+        "20240019",
+        "20240020",
+        "20240021",
+        "20240022",
+        "20240023",
+        "20240024",
+        "20240025",
+        "20240026",
+        "20240027",
+        "20240028",
+        "20240029",
+        "20240030"
+      ],
+      "progress": 62,
+      "room": "博学楼 A301",
+      "schedule": "周二 08:00–09:40",
+      "prerequisites": [
+        "CS101"
+      ],
+      "description": "从线性结构到树与图，用算法组织数据，用复杂度衡量效率。"
+    },
+    {
+      "id": "CS101",
+      "name": "程序设计基础",
+      "credits": 3,
+      "teacherIds": [
+        "T001",
+        "T002",
+        "T003"
+      ],
+      "studentIds": [
+        "20240001",
+        "20240002",
+        "20240003",
+        "20240004",
+        "20240005",
+        "20240006",
+        "20240007",
+        "20240008",
+        "20240009",
+        "20240010",
+        "20240011",
+        "20240012",
+        "20240013",
+        "20240014",
+        "20240015",
+        "20240016",
+        "20240017",
+        "20240018",
+        "20240019",
+        "20240020",
+        "20240021",
+        "20240022",
+        "20240023",
+        "20240024",
+        "20240025",
+        "20240026",
+        "20240027",
+        "20240028",
+        "20240029",
+        "20240030"
+      ],
+      "progress": 85,
+      "room": "博学楼 B205",
+      "schedule": "周三 10:00–11:40",
+      "prerequisites": [],
+      "description": "理解程序设计与问题求解，建立扎实的计算思维。"
+    },
+    {
+      "id": "CS301",
+      "name": "数据库原理",
+      "credits": 3,
+      "teacherIds": [
+        "T001",
+        "T002",
+        "T003"
+      ],
+      "studentIds": [
+        "20240001",
+        "20240002",
+        "20240003",
+        "20240004",
+        "20240005",
+        "20240006",
+        "20240007",
+        "20240008",
+        "20240009",
+        "20240010",
+        "20240011",
+        "20240012",
+        "20240013",
+        "20240014",
+        "20240015",
+        "20240016",
+        "20240017",
+        "20240018",
+        "20240019",
+        "20240020",
+        "20240021",
+        "20240022",
+        "20240023",
+        "20240024",
+        "20240025",
+        "20240026",
+        "20240027",
+        "20240028",
+        "20240029",
+        "20240030"
+      ],
+      "progress": 46,
+      "room": "求实楼 C402",
+      "schedule": "周四 14:00–15:40",
+      "prerequisites": [
+        "CS201"
+      ],
+      "description": "从关系模型、SQL 到事务，构建可靠的数据应用。"
+    }
+  ],
+  "grades": [
+    {
+      "id": "CS201:20240001",
+      "studentId": "20240001",
+      "courseId": "CS201",
+      "regular": 95,
+      "midterm": 92,
+      "final": 94
+    },
+    {
+      "id": "CS201:20240002",
+      "studentId": "20240002",
+      "courseId": "CS201",
+      "regular": 75,
+      "midterm": 61,
+      "final": 65
+    },
+    {
+      "id": "CS201:20240003",
+      "studentId": "20240003",
+      "courseId": "CS201",
+      "regular": 88,
+      "midterm": 72,
+      "final": 82
+    },
+    {
+      "id": "CS201:20240004",
+      "studentId": "20240004",
+      "courseId": "CS201",
+      "regular": 87,
+      "midterm": 86,
+      "final": 99
+    },
+    {
+      "id": "CS201:20240005",
+      "studentId": "20240005",
+      "courseId": "CS201",
+      "regular": 76,
+      "midterm": 94,
+      "final": 64
+    },
+    {
+      "id": "CS201:20240006",
+      "studentId": "20240006",
+      "courseId": "CS201",
+      "regular": 89,
+      "midterm": 55,
+      "final": 81
+    },
+    {
+      "id": "CS201:20240007",
+      "studentId": "20240007",
+      "courseId": "CS201",
+      "regular": 64,
+      "midterm": 66,
+      "final": 98
+    },
+    {
+      "id": "CS201:20240008",
+      "studentId": "20240008",
+      "courseId": "CS201",
+      "regular": 77,
+      "midterm": 77,
+      "final": 63
+    },
+    {
+      "id": "CS201:20240009",
+      "studentId": "20240009",
+      "courseId": "CS201",
+      "regular": 90,
+      "midterm": 88,
+      "final": 80
+    },
+    {
+      "id": "CS201:20240010",
+      "studentId": "20240010",
+      "courseId": "CS201",
+      "regular": 65,
+      "midterm": 99,
+      "final": 97
+    },
+    {
+      "id": "CS201:20240011",
+      "studentId": "20240011",
+      "courseId": "CS201",
+      "regular": 78,
+      "midterm": 60,
+      "final": 62
+    },
+    {
+      "id": "CS201:20240012",
+      "studentId": "20240012",
+      "courseId": "CS201",
+      "regular": 91,
+      "midterm": 71,
+      "final": 79
+    },
+    {
+      "id": "CS201:20240013",
+      "studentId": "20240013",
+      "courseId": "CS201",
+      "regular": 85,
+      "midterm": 84,
+      "final": 96
+    },
+    {
+      "id": "CS201:20240014",
+      "studentId": "20240014",
+      "courseId": "CS201",
+      "regular": 79,
+      "midterm": 93,
+      "final": 61
+    },
+    {
+      "id": "CS201:20240015",
+      "studentId": "20240015",
+      "courseId": "CS201",
+      "regular": 92,
+      "midterm": 54,
+      "final": 78
+    },
+    {
+      "id": "CS201:20240016",
+      "studentId": "20240016",
+      "courseId": "CS201",
+      "regular": 67,
+      "midterm": 65,
+      "final": 95
+    },
+    {
+      "id": "CS201:20240017",
+      "studentId": "20240017",
+      "courseId": "CS201",
+      "regular": 80,
+      "midterm": 76,
+      "final": 60
+    },
+    {
+      "id": "CS201:20240018",
+      "studentId": "20240018",
+      "courseId": "CS201",
+      "regular": 93,
+      "midterm": 87,
+      "final": 77
+    },
+    {
+      "id": "CS201:20240019",
+      "studentId": "20240019",
+      "courseId": "CS201",
+      "regular": 68,
+      "midterm": 98,
+      "final": 94
+    },
+    {
+      "id": "CS201:20240020",
+      "studentId": "20240020",
+      "courseId": "CS201",
+      "regular": 81,
+      "midterm": 59,
+      "final": 59
+    },
+    {
+      "id": "CS201:20240021",
+      "studentId": "20240021",
+      "courseId": "CS201",
+      "regular": 94,
+      "midterm": 70,
+      "final": 76
+    },
+    {
+      "id": "CS201:20240022",
+      "studentId": "20240022",
+      "courseId": "CS201",
+      "regular": 69,
+      "midterm": 81,
+      "final": 93
+    },
+    {
+      "id": "CS201:20240023",
+      "studentId": "20240023",
+      "courseId": "CS201",
+      "regular": 82,
+      "midterm": 92,
+      "final": 58
+    },
+    {
+      "id": "CS201:20240024",
+      "studentId": "20240024",
+      "courseId": "CS201",
+      "regular": 95,
+      "midterm": 53,
+      "final": 75
+    },
+    {
+      "id": "CS201:20240025",
+      "studentId": "20240025",
+      "courseId": "CS201",
+      "regular": 70,
+      "midterm": 64,
+      "final": 92
+    },
+    {
+      "id": "CS201:20240026",
+      "studentId": "20240026",
+      "courseId": "CS201",
+      "regular": 83,
+      "midterm": 75,
+      "final": 57
+    },
+    {
+      "id": "CS201:20240027",
+      "studentId": "20240027",
+      "courseId": "CS201",
+      "regular": 96,
+      "midterm": 86,
+      "final": 74
+    },
+    {
+      "id": "CS201:20240028",
+      "studentId": "20240028",
+      "courseId": "CS201",
+      "regular": 71,
+      "midterm": 97,
+      "final": 91
+    },
+    {
+      "id": "CS201:20240029",
+      "studentId": "20240029",
+      "courseId": "CS201",
+      "regular": 84,
+      "midterm": 58,
+      "final": 56
+    },
+    {
+      "id": "CS201:20240030",
+      "studentId": "20240030",
+      "courseId": "CS201",
+      "regular": 97,
+      "midterm": 69,
+      "final": 73
+    },
+    {
+      "id": "CS101:20240001",
+      "studentId": "20240001",
+      "courseId": "CS101",
+      "regular": 96,
+      "midterm": 94,
+      "final": 97
+    },
+    {
+      "id": "CS101:20240002",
+      "studentId": "20240002",
+      "courseId": "CS101",
+      "regular": 82,
+      "midterm": 70,
+      "final": 70
+    },
+    {
+      "id": "CS101:20240003",
+      "studentId": "20240003",
+      "courseId": "CS101",
+      "regular": 95,
+      "midterm": 81,
+      "final": 87
+    },
+    {
+      "id": "CS101:20240004",
+      "studentId": "20240004",
+      "courseId": "CS101",
+      "regular": 85,
+      "midterm": 92,
+      "final": 84
+    },
+    {
+      "id": "CS101:20240005",
+      "studentId": "20240005",
+      "courseId": "CS101",
+      "regular": 83,
+      "midterm": 53,
+      "final": 69
+    },
+    {
+      "id": "CS101:20240006",
+      "studentId": "20240006",
+      "courseId": "CS101",
+      "regular": 96,
+      "midterm": 64,
+      "final": 86
+    },
+    {
+      "id": "CS101:20240007",
+      "studentId": "20240007",
+      "courseId": "CS101",
+      "regular": 71,
+      "midterm": 75,
+      "final": 51
+    },
+    {
+      "id": "CS101:20240008",
+      "studentId": "20240008",
+      "courseId": "CS101",
+      "regular": 84,
+      "midterm": 86,
+      "final": 68
+    },
+    {
+      "id": "CS101:20240009",
+      "studentId": "20240009",
+      "courseId": "CS101",
+      "regular": 97,
+      "midterm": 97,
+      "final": 85
+    },
+    {
+      "id": "CS101:20240010",
+      "studentId": "20240010",
+      "courseId": "CS101",
+      "regular": 72,
+      "midterm": 58,
+      "final": 50
+    },
+    {
+      "id": "CS101:20240011",
+      "studentId": "20240011",
+      "courseId": "CS101",
+      "regular": 85,
+      "midterm": 69,
+      "final": 67
+    },
+    {
+      "id": "CS101:20240012",
+      "studentId": "20240012",
+      "courseId": "CS101",
+      "regular": 98,
+      "midterm": 80,
+      "final": 84
+    },
+    {
+      "id": "CS101:20240013",
+      "studentId": "20240013",
+      "courseId": "CS101",
+      "regular": 84,
+      "midterm": 91,
+      "final": 83
+    },
+    {
+      "id": "CS101:20240014",
+      "studentId": "20240014",
+      "courseId": "CS101",
+      "regular": 86,
+      "midterm": 52,
+      "final": 66
+    },
+    {
+      "id": "CS101:20240015",
+      "studentId": "20240015",
+      "courseId": "CS101",
+      "regular": 99,
+      "midterm": 63,
+      "final": 83
+    },
+    {
+      "id": "CS101:20240016",
+      "studentId": "20240016",
+      "courseId": "CS101",
+      "regular": 74,
+      "midterm": 74,
+      "final": 48
+    },
+    {
+      "id": "CS101:20240017",
+      "studentId": "20240017",
+      "courseId": "CS101",
+      "regular": 87,
+      "midterm": 85,
+      "final": 65
+    },
+    {
+      "id": "CS101:20240018",
+      "studentId": "20240018",
+      "courseId": "CS101",
+      "regular": 62,
+      "midterm": 96,
+      "final": 82
+    },
+    {
+      "id": "CS101:20240019",
+      "studentId": "20240019",
+      "courseId": "CS101",
+      "regular": 75,
+      "midterm": 57,
+      "final": 99
+    },
+    {
+      "id": "CS101:20240020",
+      "studentId": "20240020",
+      "courseId": "CS101",
+      "regular": 88,
+      "midterm": 68,
+      "final": 64
+    },
+    {
+      "id": "CS101:20240021",
+      "studentId": "20240021",
+      "courseId": "CS101",
+      "regular": 63,
+      "midterm": 79,
+      "final": 81
+    },
+    {
+      "id": "CS101:20240022",
+      "studentId": "20240022",
+      "courseId": "CS101",
+      "regular": 76,
+      "midterm": 90,
+      "final": 98
+    },
+    {
+      "id": "CS101:20240023",
+      "studentId": "20240023",
+      "courseId": "CS101",
+      "regular": 89,
+      "midterm": 51,
+      "final": 63
+    },
+    {
+      "id": "CS101:20240024",
+      "studentId": "20240024",
+      "courseId": "CS101",
+      "regular": 64,
+      "midterm": 62,
+      "final": 80
+    },
+    {
+      "id": "CS101:20240025",
+      "studentId": "20240025",
+      "courseId": "CS101",
+      "regular": 77,
+      "midterm": 73,
+      "final": 97
+    },
+    {
+      "id": "CS101:20240026",
+      "studentId": "20240026",
+      "courseId": "CS101",
+      "regular": 90,
+      "midterm": 84,
+      "final": 62
+    },
+    {
+      "id": "CS101:20240027",
+      "studentId": "20240027",
+      "courseId": "CS101",
+      "regular": 65,
+      "midterm": 95,
+      "final": 79
+    },
+    {
+      "id": "CS101:20240028",
+      "studentId": "20240028",
+      "courseId": "CS101",
+      "regular": 78,
+      "midterm": 56,
+      "final": 96
+    },
+    {
+      "id": "CS101:20240029",
+      "studentId": "20240029",
+      "courseId": "CS101",
+      "regular": 91,
+      "midterm": 67,
+      "final": 61
+    },
+    {
+      "id": "CS101:20240030",
+      "studentId": "20240030",
+      "courseId": "CS101",
+      "regular": 66,
+      "midterm": 78,
+      "final": 78
+    },
+    {
+      "id": "CS301:20240001",
+      "studentId": "20240001",
+      "courseId": "CS301",
+      "regular": 87,
+      "midterm": 84,
+      "final": 86
+    },
+    {
+      "id": "CS301:20240002",
+      "studentId": "20240002",
+      "courseId": "CS301",
+      "regular": 89,
+      "midterm": 79,
+      "final": 75
+    },
+    {
+      "id": "CS301:20240003",
+      "studentId": "20240003",
+      "courseId": "CS301",
+      "regular": 64,
+      "midterm": 90,
+      "final": 92
+    },
+    {
+      "id": "CS301:20240004",
+      "studentId": "20240004",
+      "courseId": "CS301",
+      "regular": 81,
+      "midterm": 76,
+      "final": 79
+    },
+    {
+      "id": "CS301:20240005",
+      "studentId": "20240005",
+      "courseId": "CS301",
+      "regular": 90,
+      "midterm": 62,
+      "final": 74
+    },
+    {
+      "id": "CS301:20240006",
+      "studentId": "20240006",
+      "courseId": "CS301",
+      "regular": 65,
+      "midterm": 73,
+      "final": 91
+    },
+    {
+      "id": "CS301:20240007",
+      "studentId": "20240007",
+      "courseId": "CS301",
+      "regular": 78,
+      "midterm": 84,
+      "final": 56
+    },
+    {
+      "id": "CS301:20240008",
+      "studentId": "20240008",
+      "courseId": "CS301",
+      "regular": 91,
+      "midterm": 95,
+      "final": 73
+    },
+    {
+      "id": "CS301:20240009",
+      "studentId": "20240009",
+      "courseId": "CS301",
+      "regular": 66,
+      "midterm": 56,
+      "final": 90
+    },
+    {
+      "id": "CS301:20240010",
+      "studentId": "20240010",
+      "courseId": "CS301",
+      "regular": 79,
+      "midterm": 67,
+      "final": 55
+    },
+    {
+      "id": "CS301:20240011",
+      "studentId": "20240011",
+      "courseId": "CS301",
+      "regular": 92,
+      "midterm": 78,
+      "final": 72
+    },
+    {
+      "id": "CS301:20240012",
+      "studentId": "20240012",
+      "courseId": "CS301",
+      "regular": 67,
+      "midterm": 89,
+      "final": 89
+    },
+    {
+      "id": "CS301:20240013",
+      "studentId": "20240013",
+      "courseId": "CS301",
+      "regular": 80,
+      "midterm": 73,
+      "final": 76
+    },
+    {
+      "id": "CS301:20240014",
+      "studentId": "20240014",
+      "courseId": "CS301",
+      "regular": 93,
+      "midterm": 61,
+      "final": 71
+    },
+    {
+      "id": "CS301:20240015",
+      "studentId": "20240015",
+      "courseId": "CS301",
+      "regular": 68,
+      "midterm": 72,
+      "final": 88
+    },
+    {
+      "id": "CS301:20240016",
+      "studentId": "20240016",
+      "courseId": "CS301",
+      "regular": 81,
+      "midterm": 83,
+      "final": 53
+    },
+    {
+      "id": "CS301:20240017",
+      "studentId": "20240017",
+      "courseId": "CS301",
+      "regular": 94,
+      "midterm": 94,
+      "final": 70
+    },
+    {
+      "id": "CS301:20240018",
+      "studentId": "20240018",
+      "courseId": "CS301",
+      "regular": 69,
+      "midterm": 55,
+      "final": 87
+    },
+    {
+      "id": "CS301:20240019",
+      "studentId": "20240019",
+      "courseId": "CS301",
+      "regular": 82,
+      "midterm": 66,
+      "final": 52
+    },
+    {
+      "id": "CS301:20240020",
+      "studentId": "20240020",
+      "courseId": "CS301",
+      "regular": 95,
+      "midterm": 77,
+      "final": 69
+    },
+    {
+      "id": "CS301:20240021",
+      "studentId": "20240021",
+      "courseId": "CS301",
+      "regular": 70,
+      "midterm": 88,
+      "final": 86
+    },
+    {
+      "id": "CS301:20240022",
+      "studentId": "20240022",
+      "courseId": "CS301",
+      "regular": 83,
+      "midterm": 99,
+      "final": 51
+    },
+    {
+      "id": "CS301:20240023",
+      "studentId": "20240023",
+      "courseId": "CS301",
+      "regular": 96,
+      "midterm": 60,
+      "final": 68
+    },
+    {
+      "id": "CS301:20240024",
+      "studentId": "20240024",
+      "courseId": "CS301",
+      "regular": 71,
+      "midterm": 71,
+      "final": 85
+    },
+    {
+      "id": "CS301:20240025",
+      "studentId": "20240025",
+      "courseId": "CS301",
+      "regular": 84,
+      "midterm": 82,
+      "final": 50
+    },
+    {
+      "id": "CS301:20240026",
+      "studentId": "20240026",
+      "courseId": "CS301",
+      "regular": 97,
+      "midterm": 93,
+      "final": 67
+    },
+    {
+      "id": "CS301:20240027",
+      "studentId": "20240027",
+      "courseId": "CS301",
+      "regular": 72,
+      "midterm": 54,
+      "final": 84
+    },
+    {
+      "id": "CS301:20240028",
+      "studentId": "20240028",
+      "courseId": "CS301",
+      "regular": 85,
+      "midterm": 65,
+      "final": 49
+    },
+    {
+      "id": "CS301:20240029",
+      "studentId": "20240029",
+      "courseId": "CS301",
+      "regular": 98,
+      "midterm": 76,
+      "final": 66
+    },
+    {
+      "id": "CS301:20240030",
+      "studentId": "20240030",
+      "courseId": "CS301",
+      "regular": 73,
+      "midterm": 87,
+      "final": 83
+    }
+  ],
+  "assignments": [
+    {
+      "id": "A001",
+      "courseId": "CS201",
+      "title": "实验三 二叉树与遍历",
+      "description": "实现二叉树的先序、中序、后序遍历，给出时间与空间复杂度，并分析空树边界。",
+      "deadline": "2026-10-16T23:59",
+      "maxScore": 100,
+      "teacherId": "T001"
+    },
+    {
+      "id": "A002",
+      "courseId": "CS201",
+      "title": "实验二 栈与表达式求值",
+      "description": "用栈实现中缀表达式转后缀表达式与求值，处理非法表达式。",
+      "deadline": "2026-10-10T23:59",
+      "maxScore": 100,
+      "teacherId": "T001"
+    },
+    {
+      "id": "A003",
+      "courseId": "CS201",
+      "title": "课程项目 阶段设计文档",
+      "description": "提交智慧教学管理系统的数据模型、算法设计与交互流程。",
+      "deadline": "2026-10-20T23:59",
+      "maxScore": 100,
+      "teacherId": "T001"
+    }
+  ],
+  "submissions": [
+    {
+      "id": "A002:20240001",
+      "assignmentId": "A002",
+      "studentId": "20240001",
+      "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
+      "submittedAt": "2026-10-09 18:30",
+      "score": 78,
+      "feedback": "实现完整，建议补充异常输入测试。"
+    },
+    {
+      "id": "A002:20240002",
+      "assignmentId": "A002",
+      "studentId": "20240002",
+      "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
+      "submittedAt": "2026-10-09 18:30",
+      "score": 79,
+      "feedback": "实现完整，建议补充异常输入测试。"
+    },
+    {
+      "id": "A002:20240003",
+      "assignmentId": "A002",
+      "studentId": "20240003",
+      "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
+      "submittedAt": "2026-10-09 18:30",
+      "score": 80,
+      "feedback": "实现完整，建议补充异常输入测试。"
+    },
+    {
+      "id": "A002:20240004",
+      "assignmentId": "A002",
+      "studentId": "20240004",
+      "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
+      "submittedAt": "2026-10-09 18:30",
+      "score": 81,
+      "feedback": "实现完整，建议补充异常输入测试。"
+    },
+    {
+      "id": "A002:20240005",
+      "assignmentId": "A002",
+      "studentId": "20240005",
+      "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
+      "submittedAt": "2026-10-09 18:30",
+      "score": 82,
+      "feedback": "实现完整，建议补充异常输入测试。"
+    },
+    {
+      "id": "A002:20240006",
+      "assignmentId": "A002",
+      "studentId": "20240006",
+      "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
+      "submittedAt": "2026-10-09 18:30",
+      "score": 83,
+      "feedback": "实现完整，建议补充异常输入测试。"
+    },
+    {
+      "id": "A002:20240007",
+      "assignmentId": "A002",
+      "studentId": "20240007",
+      "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
+      "submittedAt": "2026-10-09 18:30",
+      "score": 84,
+      "feedback": "实现完整，建议补充异常输入测试。"
+    },
+    {
+      "id": "A002:20240008",
+      "assignmentId": "A002",
+      "studentId": "20240008",
+      "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
+      "submittedAt": "2026-10-09 18:30",
+      "score": 85,
+      "feedback": "实现完整，建议补充异常输入测试。"
+    },
+    {
+      "id": "A002:20240009",
+      "assignmentId": "A002",
+      "studentId": "20240009",
+      "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
+      "submittedAt": "2026-10-09 18:30",
+      "score": 86,
+      "feedback": "实现完整，建议补充异常输入测试。"
+    },
+    {
+      "id": "A002:20240010",
+      "assignmentId": "A002",
+      "studentId": "20240010",
+      "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
+      "submittedAt": "2026-10-09 18:30",
+      "score": 87,
+      "feedback": "实现完整，建议补充异常输入测试。"
+    },
+    {
+      "id": "A002:20240011",
+      "assignmentId": "A002",
+      "studentId": "20240011",
+      "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
+      "submittedAt": "2026-10-09 18:30",
+      "score": 88,
+      "feedback": "实现完整，建议补充异常输入测试。"
+    },
+    {
+      "id": "A002:20240012",
+      "assignmentId": "A002",
+      "studentId": "20240012",
+      "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
+      "submittedAt": "2026-10-09 18:30",
+      "score": 89,
+      "feedback": "实现完整，建议补充异常输入测试。"
+    },
+    {
+      "id": "A002:20240013",
+      "assignmentId": "A002",
+      "studentId": "20240013",
+      "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
+      "submittedAt": "2026-10-09 18:30",
+      "score": 90,
+      "feedback": "实现完整，建议补充异常输入测试。"
+    },
+    {
+      "id": "A002:20240014",
+      "assignmentId": "A002",
+      "studentId": "20240014",
+      "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
+      "submittedAt": "2026-10-09 18:30",
+      "score": 91,
+      "feedback": "实现完整，建议补充异常输入测试。"
+    },
+    {
+      "id": "A002:20240015",
+      "assignmentId": "A002",
+      "studentId": "20240015",
+      "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
+      "submittedAt": "2026-10-09 18:30",
+      "score": 92,
+      "feedback": "实现完整，建议补充异常输入测试。"
+    },
+    {
+      "id": "A002:20240016",
+      "assignmentId": "A002",
+      "studentId": "20240016",
+      "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
+      "submittedAt": "2026-10-09 18:30",
+      "score": 93,
+      "feedback": "实现完整，建议补充异常输入测试。"
+    },
+    {
+      "id": "A002:20240017",
+      "assignmentId": "A002",
+      "studentId": "20240017",
+      "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
+      "submittedAt": "2026-10-09 18:30",
+      "score": 94,
+      "feedback": "实现完整，建议补充异常输入测试。"
+    },
+    {
+      "id": "A002:20240018",
+      "assignmentId": "A002",
+      "studentId": "20240018",
+      "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
+      "submittedAt": "2026-10-09 18:30",
+      "score": 95,
+      "feedback": "实现完整，建议补充异常输入测试。"
+    },
+    {
+      "id": "A002:20240019",
+      "assignmentId": "A002",
+      "studentId": "20240019",
+      "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
+      "submittedAt": "2026-10-09 18:30",
+      "score": null,
+      "feedback": ""
+    },
+    {
+      "id": "A002:20240020",
+      "assignmentId": "A002",
+      "studentId": "20240020",
+      "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
+      "submittedAt": "2026-10-09 18:30",
+      "score": null,
+      "feedback": ""
+    },
+    {
+      "id": "A002:20240021",
+      "assignmentId": "A002",
+      "studentId": "20240021",
+      "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
+      "submittedAt": "2026-10-09 18:30",
+      "score": null,
+      "feedback": ""
+    },
+    {
+      "id": "A002:20240022",
+      "assignmentId": "A002",
+      "studentId": "20240022",
+      "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
+      "submittedAt": "2026-10-09 18:30",
+      "score": null,
+      "feedback": ""
+    },
+    {
+      "id": "A002:20240023",
+      "assignmentId": "A002",
+      "studentId": "20240023",
+      "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
+      "submittedAt": "2026-10-09 18:30",
+      "score": null,
+      "feedback": ""
+    },
+    {
+      "id": "A002:20240024",
+      "assignmentId": "A002",
+      "studentId": "20240024",
+      "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
+      "submittedAt": "2026-10-09 18:30",
+      "score": null,
+      "feedback": ""
+    },
+    {
+      "id": "A002:20240025",
+      "assignmentId": "A002",
+      "studentId": "20240025",
+      "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
+      "submittedAt": "2026-10-09 18:30",
+      "score": null,
+      "feedback": ""
+    },
+    {
+      "id": "A002:20240026",
+      "assignmentId": "A002",
+      "studentId": "20240026",
+      "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
+      "submittedAt": "2026-10-09 18:30",
+      "score": null,
+      "feedback": ""
+    },
+    {
+      "id": "A001:20240001",
+      "assignmentId": "A001",
+      "studentId": "20240001",
+      "content": "使用递归完成二叉树遍历，时间复杂度 O(n)，空间复杂度 O(h)。",
+      "submittedAt": "2026-10-12 20:15",
+      "score": null,
+      "feedback": ""
+    },
+    {
+      "id": "A001:20240002",
+      "assignmentId": "A001",
+      "studentId": "20240002",
+      "content": "使用递归完成二叉树遍历，时间复杂度 O(n)，空间复杂度 O(h)。",
+      "submittedAt": "2026-10-12 20:15",
+      "score": null,
+      "feedback": ""
+    },
+    {
+      "id": "A001:20240003",
+      "assignmentId": "A001",
+      "studentId": "20240003",
+      "content": "使用递归完成二叉树遍历，时间复杂度 O(n)，空间复杂度 O(h)。",
+      "submittedAt": "2026-10-12 20:15",
+      "score": null,
+      "feedback": ""
+    },
+    {
+      "id": "A001:20240004",
+      "assignmentId": "A001",
+      "studentId": "20240004",
+      "content": "使用递归完成二叉树遍历，时间复杂度 O(n)，空间复杂度 O(h)。",
+      "submittedAt": "2026-10-12 20:15",
+      "score": null,
+      "feedback": ""
+    },
+    {
+      "id": "A001:20240005",
+      "assignmentId": "A001",
+      "studentId": "20240005",
+      "content": "使用递归完成二叉树遍历，时间复杂度 O(n)，空间复杂度 O(h)。",
+      "submittedAt": "2026-10-12 20:15",
+      "score": null,
+      "feedback": ""
+    },
+    {
+      "id": "A001:20240006",
+      "assignmentId": "A001",
+      "studentId": "20240006",
+      "content": "使用递归完成二叉树遍历，时间复杂度 O(n)，空间复杂度 O(h)。",
+      "submittedAt": "2026-10-12 20:15",
+      "score": null,
+      "feedback": ""
+    },
+    {
+      "id": "A001:20240007",
+      "assignmentId": "A001",
+      "studentId": "20240007",
+      "content": "使用递归完成二叉树遍历，时间复杂度 O(n)，空间复杂度 O(h)。",
+      "submittedAt": "2026-10-12 20:15",
+      "score": null,
+      "feedback": ""
+    },
+    {
+      "id": "A001:20240008",
+      "assignmentId": "A001",
+      "studentId": "20240008",
+      "content": "使用递归完成二叉树遍历，时间复杂度 O(n)，空间复杂度 O(h)。",
+      "submittedAt": "2026-10-12 20:15",
+      "score": null,
+      "feedback": ""
+    }
+  ],
+  "attendance": [
+    {
+      "id": "CS201:2026-10-13:20240001",
+      "studentId": "20240001",
+      "courseId": "CS201",
+      "date": "2026-10-13",
+      "status": "出勤"
+    },
+    {
+      "id": "CS201:2026-10-13:20240002",
+      "studentId": "20240002",
+      "courseId": "CS201",
+      "date": "2026-10-13",
+      "status": "出勤"
+    },
+    {
+      "id": "CS201:2026-10-13:20240003",
+      "studentId": "20240003",
+      "courseId": "CS201",
+      "date": "2026-10-13",
+      "status": "出勤"
+    },
+    {
+      "id": "CS201:2026-10-13:20240004",
+      "studentId": "20240004",
+      "courseId": "CS201",
+      "date": "2026-10-13",
+      "status": "出勤"
+    },
+    {
+      "id": "CS201:2026-10-13:20240005",
+      "studentId": "20240005",
+      "courseId": "CS201",
+      "date": "2026-10-13",
+      "status": "出勤"
+    },
+    {
+      "id": "CS201:2026-10-13:20240006",
+      "studentId": "20240006",
+      "courseId": "CS201",
+      "date": "2026-10-13",
+      "status": "出勤"
+    },
+    {
+      "id": "CS201:2026-10-13:20240007",
+      "studentId": "20240007",
+      "courseId": "CS201",
+      "date": "2026-10-13",
+      "status": "缺勤"
+    },
+    {
+      "id": "CS201:2026-10-13:20240008",
+      "studentId": "20240008",
+      "courseId": "CS201",
+      "date": "2026-10-13",
+      "status": "出勤"
+    },
+    {
+      "id": "CS201:2026-10-13:20240009",
+      "studentId": "20240009",
+      "courseId": "CS201",
+      "date": "2026-10-13",
+      "status": "出勤"
+    },
+    {
+      "id": "CS201:2026-10-13:20240010",
+      "studentId": "20240010",
+      "courseId": "CS201",
+      "date": "2026-10-13",
+      "status": "迟到"
+    },
+    {
+      "id": "CS201:2026-10-13:20240011",
+      "studentId": "20240011",
+      "courseId": "CS201",
+      "date": "2026-10-13",
+      "status": "出勤"
+    },
+    {
+      "id": "CS201:2026-10-13:20240012",
+      "studentId": "20240012",
+      "courseId": "CS201",
+      "date": "2026-10-13",
+      "status": "出勤"
+    },
+    {
+      "id": "CS201:2026-10-13:20240013",
+      "studentId": "20240013",
+      "courseId": "CS201",
+      "date": "2026-10-13",
+      "status": "出勤"
+    },
+    {
+      "id": "CS201:2026-10-13:20240014",
+      "studentId": "20240014",
+      "courseId": "CS201",
+      "date": "2026-10-13",
+      "status": "出勤"
+    },
+    {
+      "id": "CS201:2026-10-13:20240015",
+      "studentId": "20240015",
+      "courseId": "CS201",
+      "date": "2026-10-13",
+      "status": "出勤"
+    },
+    {
+      "id": "CS201:2026-10-13:20240016",
+      "studentId": "20240016",
+      "courseId": "CS201",
+      "date": "2026-10-13",
+      "status": "出勤"
+    },
+    {
+      "id": "CS201:2026-10-13:20240017",
+      "studentId": "20240017",
+      "courseId": "CS201",
+      "date": "2026-10-13",
+      "status": "出勤"
+    },
+    {
+      "id": "CS201:2026-10-13:20240018",
+      "studentId": "20240018",
+      "courseId": "CS201",
+      "date": "2026-10-13",
+      "status": "出勤"
+    },
+    {
+      "id": "CS201:2026-10-13:20240019",
+      "studentId": "20240019",
+      "courseId": "CS201",
+      "date": "2026-10-13",
+      "status": "缺勤"
+    },
+    {
+      "id": "CS201:2026-10-13:20240020",
+      "studentId": "20240020",
+      "courseId": "CS201",
+      "date": "2026-10-13",
+      "status": "出勤"
+    },
+    {
+      "id": "CS201:2026-10-13:20240021",
+      "studentId": "20240021",
+      "courseId": "CS201",
+      "date": "2026-10-13",
+      "status": "出勤"
+    },
+    {
+      "id": "CS201:2026-10-13:20240022",
+      "studentId": "20240022",
+      "courseId": "CS201",
+      "date": "2026-10-13",
+      "status": "出勤"
+    },
+    {
+      "id": "CS201:2026-10-13:20240023",
+      "studentId": "20240023",
+      "courseId": "CS201",
+      "date": "2026-10-13",
+      "status": "出勤"
+    },
+    {
+      "id": "CS201:2026-10-13:20240024",
+      "studentId": "20240024",
+      "courseId": "CS201",
+      "date": "2026-10-13",
+      "status": "迟到"
+    },
+    {
+      "id": "CS201:2026-10-13:20240025",
+      "studentId": "20240025",
+      "courseId": "CS201",
+      "date": "2026-10-13",
+      "status": "出勤"
+    },
+    {
+      "id": "CS201:2026-10-13:20240026",
+      "studentId": "20240026",
+      "courseId": "CS201",
+      "date": "2026-10-13",
+      "status": "出勤"
+    },
+    {
+      "id": "CS201:2026-10-13:20240027",
+      "studentId": "20240027",
+      "courseId": "CS201",
+      "date": "2026-10-13",
+      "status": "出勤"
+    },
+    {
+      "id": "CS201:2026-10-13:20240028",
+      "studentId": "20240028",
+      "courseId": "CS201",
+      "date": "2026-10-13",
+      "status": "出勤"
+    },
+    {
+      "id": "CS201:2026-10-13:20240029",
+      "studentId": "20240029",
+      "courseId": "CS201",
+      "date": "2026-10-13",
+      "status": "出勤"
+    },
+    {
+      "id": "CS201:2026-10-13:20240030",
+      "studentId": "20240030",
+      "courseId": "CS201",
+      "date": "2026-10-13",
+      "status": "出勤"
+    }
+  ],
+  "records": [
+    {
+      "id": "R001",
+      "studentId": "20240001",
+      "type": "获奖",
+      "title": "校级程序设计竞赛一等奖",
+      "severity": 0,
+      "date": "2026-10-09",
+      "description": "个人赛获奖，计入综合发展档案。"
+    },
+    {
+      "id": "R002",
+      "studentId": "20240007",
+      "type": "不良记录",
+      "title": "连续缺勤提醒",
+      "severity": 2,
+      "date": "2026-10-13",
+      "description": "需安排辅导并跟进学习状态。"
+    },
+    {
+      "id": "R003",
+      "studentId": "20240004",
+      "type": "学术交流",
+      "title": "开源技术分享会",
+      "severity": 0,
+      "date": "2026-10-11",
+      "description": "分享图算法在校园导航中的应用。"
+    },
+    {
+      "id": "R004",
+      "studentId": "20240013",
+      "type": "竞赛",
+      "title": "大学生算法挑战赛",
+      "severity": 0,
+      "date": "2026-10-12",
+      "description": "已报名，进入校内集训阶段。"
+    }
+  ],
+  "questions": [
+    {
+      "id": "Q001",
+      "studentId": "20240007",
+      "courseId": "CS201",
+      "title": "链表删除节点时如何避免断链",
+      "content": "删除中间节点时，应该先更新哪个指针？",
+      "priority": 1,
+      "createdAt": "2026-10-13 09:15",
+      "answer": "",
+      "teacherId": ""
+    },
+    {
+      "id": "Q002",
+      "studentId": "20240001",
+      "courseId": "CS201",
+      "title": "递归遍历的空间复杂度如何分析",
+      "content": "平衡树与退化链表的复杂度是否相同？",
+      "priority": 2,
+      "createdAt": "2026-10-12 19:40",
+      "answer": "递归栈深度等于树高 h，空间复杂度 O(h)。平衡树 h 为 O(log n)，退化树最坏为 O(n)。",
+      "teacherId": "T001"
+    }
+  ],
+  "notices": [
+    {
+      "id": "N001",
+      "title": "第六周教学安排与实验提醒",
+      "content": "本周学习二叉树与遍历。请于周五前提交实验三，答疑时间为周三 16:00，地点博学楼 A301。",
+      "courseId": "CS201",
+      "channel": "站内",
+      "createdAt": "2026-10-12 10:00",
+      "author": "陈明"
+    }
+  ],
+  "deliveries": [],
+  "audit": [
+    {
+      "id": "LOG001",
+      "time": "2026-10-12 10:00",
+      "actor": "系统",
+      "action": "初始化演示数据",
+      "detail": "30 名学生 · 3 名教师 · 3 门课程"
+    }
+  ]
+}
