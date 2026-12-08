@@ -30,7 +30,8 @@ export class MinHeap {
 // 有向无环图的拓扑排序，给出先修课程学习顺序并检测循环依赖。
 export function topologicalSort(courses){const indegree=new Map(courses.map(x=>[x.id,0])),next=new Map(courses.map(x=>[x.id,[]]));for(const c of courses)for(const p of c.prerequisites||[]){if(!indegree.has(p))throw Error('先修课程不存在');indegree.set(c.id,indegree.get(c.id)+1);next.get(p).push(c.id);}const q=new Queue(courses.filter(c=>indegree.get(c.id)===0).map(c=>c.id)),out=[];while(q.length){const id=q.dequeue();out.push(id);for(const n of next.get(id)){indegree.set(n,indegree.get(n)-1);if(!indegree.get(n))q.enqueue(n);}}if(out.length!==courses.length)throw Error('先修课程存在循环依赖');return out;}
 export function gpa(score){return score<60?0:Math.min(4,1+(score-60)/10);}
-export function finalScore(g){return Math.round((g.regular*0.3+g.midterm*0.2+g.final*0.5)*10)/10;}
+export const defaultWeights={regular:30,midterm:20,final:50};
+export function finalScore(g,w=defaultWeights){return Math.round((g.regular*w.regular+g.midterm*w.midterm+g.final*w.final)/10)/10;}
 export function parseCSV(source){
   source=source.replace(/^\uFEFF/,'');const rows=[];let row=[],cell='',quoted=false;
   for(let i=0;i<source.length;i++){const c=source[i];if(c==='"'){if(quoted&&source[i+1]==='"'){cell+='"';i++;}else quoted=!quoted;}else if(c===','&&!quoted){row.push(cell);cell='';}else if((c==='\n'||c==='\r')&&!quoted){if(c==='\r'&&source[i+1]==='\n')i++;row.push(cell);if(row.some(x=>x.trim()))rows.push(row);row=[];cell='';}else cell+=c;}
