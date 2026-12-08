@@ -1,0 +1,21 @@
+✔ hash table resolves collisions and overwrites (0.9301ms)
+✔ merge sort is stable and does not mutate input (0.5815ms)
+✔ KMP handles Unicode, empty and repetitive patterns (0.2059ms)
+✔ linked queue maintains FIFO across empty reuse (0.7229ms)
+✔ min heap orders question priority and time (0.349ms)
+✔ DAG order and cycle detection (0.6775ms)
+✔ weighted score and GPA boundary (0.1446ms)
+✔ demo grade validation preserves original state (1.0964ms)
+✔ student cannot edit grades and sees only own data (0.6288ms)
+✔ notice queue records distinct station and email tasks (17.3652ms)
+✔ course minimum cohort requirements (0.6507ms)
+✔ CSV handles BOM quotes commas and newlines (0.5113ms)
+✔ batch import rolls back in browser on invalid row (1.1095ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 117.0004

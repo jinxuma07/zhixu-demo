@@ -1,0 +1,113 @@
+test_assignment_submission_grading_flow (__main__.API.test_assignment_submission_grading_flow) ... ok
+test_attendance_idempotency (__main__.API.test_attendance_idempotency) ... ok
+test_authentication_and_logout (__main__.API.test_authentication_and_logout) ... ok
+test_course_scoped_read_and_lesson (__main__.API.test_course_scoped_read_and_lesson) ... ok
+test_csrf_denial (__main__.API.test_csrf_denial) ... ok
+test_duplicate_and_edit (__main__.API.test_duplicate_and_edit) ... ok
+test_exact_fuzzy_queries (__main__.API.test_exact_fuzzy_queries) ... ok
+test_grade_validation_and_transaction (__main__.API.test_grade_validation_and_transaction) ... ok
+test_import_atomic_rollback (__main__.API.test_import_atomic_rollback) ... ok
+test_mail_protocol_without_external_network (__main__.API.test_mail_protocol_without_external_network) ... ok
+test_minimum_size_and_cycle (__main__.API.test_minimum_size_and_cycle) ... ok
+test_notice_outbox_and_no_fake_email (__main__.API.test_notice_outbox_and_no_fake_email) ... ok
+test_parallel_mutations_no_lost_updates (__main__.API.test_parallel_mutations_no_lost_updates) ... ok
+test_question_answer_and_records (__main__.API.test_question_answer_and_records) ... ok
+test_recovery_and_mode_separation (__main__.API.test_recovery_and_mode_separation) ... ok
+test_score_search_and_enrollment (__main__.API.test_score_search_and_enrollment) ... ok
+test_static_path_protection (__main__.API.test_static_path_protection) ... ok
+test_student_cannot_grade (__main__.API.test_student_cannot_grade) ... ok
+test_student_data_isolation (__main__.API.test_student_data_isolation) ... ok
+test_teacher_scope (__main__.API.test_teacher_scope) ... ok
+test_hash_collisions_and_update (__main__.Algorithms.test_hash_collisions_and_update) ... ok
+test_kmp_unicode_and_repetition (__main__.Algorithms.test_kmp_unicode_and_repetition) ... ok
+test_merge_stable_and_reverse (__main__.Algorithms.test_merge_stable_and_reverse) ... ok
+test_queue_fifo_and_reuse (__main__.Algorithms.test_queue_fifo_and_reuse) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 3.342s
+
+OK
+[2026-11-29 21:24] POST /api/login 200
+[2026-11-29 21:24] POST /api/action 200
+[2026-11-29 21:24] POST /api/login 200
+[2026-11-29 21:24] POST /api/action 200
+[2026-11-29 21:24] POST /api/action 200
+[2026-11-29 21:24] POST /api/action 400
+[2026-11-29 21:24] POST /api/action 400
+[2026-11-29 21:24] POST /api/login 200
+[2026-11-29 21:24] POST /api/action 200
+[2026-11-29 21:24] POST /api/action 200
+[2026-11-29 21:24] GET /api/state 401
+[2026-11-29 21:24] POST /api/login 401
+[2026-11-29 21:24] POST /api/login 200
+[2026-11-29 21:24] GET /api/state 200
+[2026-11-29 21:24] POST /api/logout 200
+[2026-11-29 21:24] GET /api/state 401
+[2026-11-29 21:24] POST /api/login 200
+[2026-11-29 21:24] GET /api/state 200
+[2026-11-29 21:24] GET /api/search 200
+[2026-11-29 21:24] POST /api/action 200
+[2026-11-29 21:24] POST /api/action 400
+[2026-11-29 21:24] POST /api/login 200
+[2026-11-29 21:24] GET /api/state 200
+[2026-11-29 21:24] POST /api/login 200
+[2026-11-29 21:24] POST /api/action 400
+[2026-11-29 21:24] POST /api/login 200
+[2026-11-29 21:24] POST /api/action 400
+[2026-11-29 21:24] POST /api/action 400
+[2026-11-29 21:24] POST /api/action 400
+[2026-11-29 21:24] POST /api/action 200
+[2026-11-29 21:24] POST /api/login 200
+[2026-11-29 21:24] POST /api/login 200
+[2026-11-29 21:24] GET /api/search 200
+[2026-11-29 21:24] GET /api/search 200
+[2026-11-29 21:24] GET /api/search 200
+[2026-11-29 21:24] POST /api/login 200
+[2026-11-29 21:24] POST /api/action 200
+[2026-11-29 21:24] POST /api/action 400
+[2026-11-29 21:24] GET /api/state 200
+[2026-11-29 21:24] POST /api/login 200
+[2026-11-29 21:24] POST /api/action 400
+[2026-11-29 21:24] GET /api/state 200
+[2026-11-29 21:24] POST /api/action 200
+[2026-11-29 21:24] POST /api/login 200
+[2026-11-29 21:24] POST /api/action 200
+[2026-11-29 21:24] POST /api/action 200
+[2026-11-29 21:24] POST /api/action 200
+[2026-11-29 21:24] POST /api/action 200
+[2026-11-29 21:24] POST /api/login 200
+[2026-11-29 21:24] POST /api/action 200
+[2026-11-29 21:24] POST /api/login 200
+[2026-11-29 21:24] POST /api/action 400
+[2026-11-29 21:24] POST /api/action 400
+[2026-11-29 21:24] POST /api/action 400
+[2026-11-29 21:24] GET /api/state 200
+[2026-11-29 21:24] POST /api/login 200
+[2026-11-29 21:24] POST /api/action 200
+[2026-11-29 21:24] POST /api/action 200
+[2026-11-29 21:24] POST /api/login 200
+[2026-11-29 21:24] POST /api/action 200
+[2026-11-29 21:24] POST /api/action 200
+[2026-11-29 21:24] POST /api/action 200
+[2026-11-29 21:24] POST /api/action 200
+[2026-11-29 21:24] POST /api/action 200
+[2026-11-29 21:24] POST /api/action 200
+[2026-11-29 21:24] GET /api/state 200
+[2026-11-29 21:24] POST /api/login 200
+[2026-11-29 21:24] POST /api/action 200
+[2026-11-29 21:24] POST /api/login 200
+[2026-11-29 21:24] POST /api/action 200
+[2026-11-29 21:24] POST /api/action 200
+[2026-11-29 21:24] POST /api/login 200
+[2026-11-29 21:24] GET /api/search 200
+[2026-11-29 21:24] POST /api/action 200
+[2026-11-29 21:24] GET /../server.py 404
+[2026-11-29 21:24] GET /%2e%2e/server.py 404
+[2026-11-29 21:24] GET /seed.json 200
+[2026-11-29 21:24] POST /api/login 200
+[2026-11-29 21:24] POST /api/action 400
+[2026-11-29 21:24] POST /api/login 200
+[2026-11-29 21:24] GET /api/state 200
+[2026-11-29 21:24] POST /api/login 200
+[2026-11-29 21:24] POST /api/action 400
+{"time": "2026-11-29 21:24", "environment": "Windows-11-10.0.26300-SP0", "python": "3.13.17", "tests": 24, "failures": 0, "errors": 0, "elapsed_s": 3.485, "benchmark": [{"n": 1000, "sort_ms": 1.587, "hash_ms": 0.115, "scan_ms": 9.347, "kmp_ms": 0.452}, {"n": 10000, "sort_ms": 21.592, "hash_ms": 0.1, "scan_ms": 48.562, "kmp_ms": 4.523}, {"n": 50000, "sort_ms": 156.003, "hash_ms": 0.138, "scan_ms": 266.345, "kmp_ms": 24.06}]}

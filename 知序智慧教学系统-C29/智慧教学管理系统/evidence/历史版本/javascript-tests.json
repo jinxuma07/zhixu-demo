@@ -1,0 +1,11 @@
+{
+  "date": "2026-10-13",
+  "command": "node --test tests/algorithms.test.mjs",
+  "tests": 13,
+  "pass": 13,
+  "fail": 0,
+  "cancelled": 0,
+  "skipped": 0,
+  "duration_ms": 158.8427,
+  "notes": "包含空成绩拒绝校验；与 Python 19 项测试合计 32 项。"
+}

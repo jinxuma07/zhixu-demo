@@ -1,0 +1,32 @@
+{
+  "time": "2026-12-08 13:36",
+  "environment": "Windows-11-10.0.26300-SP0",
+  "python": "3.13.17",
+  "tests": 25,
+  "failures": 0,
+  "errors": 0,
+  "elapsed_s": 16.773,
+  "benchmark": [
+    {
+      "n": 1000,
+      "sort_ms": 2.108,
+      "hash_ms": 0.17,
+      "scan_ms": 7.477,
+      "kmp_ms": 0.924
+    },
+    {
+      "n": 10000,
+      "sort_ms": 36.189,
+      "hash_ms": 0.263,
+      "scan_ms": 78.244,
+      "kmp_ms": 6.707
+    },
+    {
+      "n": 50000,
+      "sort_ms": 185.573,
+      "hash_ms": 0.156,
+      "scan_ms": 322.366,
+      "kmp_ms": 29.354
+    }
+  ]
+}
