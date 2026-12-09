@@ -1,6 +1,10 @@
 {
   "version": 1,
   "campusRevision": 1,
+  "m1Revision": 1,
+  "m2Revision": 1,
+  "m3Revision": 1,
+  "m4Revision": 1,
   "demoGradeRevision": 2,
   "previousGradeScores": {
     "CS201:20240001": [
@@ -6342,9 +6346,17 @@
         "CS101"
       ],
       "description": "从线性结构到树与图，用算法组织数据，用复杂度衡量效率。",
+      "category": "必修",
       "classNames": [
         "计算机2401"
       ],
+      "slots": [
+        {
+          "day": 2,
+          "period": 1
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -6397,9 +6409,17 @@
       "schedule": "周二 10:00–11:40",
       "prerequisites": [],
       "description": "理解程序设计与问题求解，建立扎实的计算思维。",
+      "category": "必修",
       "classNames": [
         "计算机2401"
       ],
+      "slots": [
+        {
+          "day": 2,
+          "period": 2
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -6454,9 +6474,17 @@
         "CS201"
       ],
       "description": "从关系模型、SQL 到事务，构建可靠的数据应用。",
+      "category": "必修",
       "classNames": [
         "计算机2401"
       ],
+      "slots": [
+        {
+          "day": 2,
+          "period": 3
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -6470,6 +6498,7 @@
       "progress": 62,
       "description": "计算机科学与技术专业课程 · 数据结构",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "计算机2301"
       ],
@@ -6512,6 +6541,13 @@
       ],
       "room": "博学楼 102",
       "schedule": "周三 08:00–09:40",
+      "slots": [
+        {
+          "day": 3,
+          "period": 1
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -6525,6 +6561,7 @@
       "progress": 85,
       "description": "计算机科学与技术专业课程 · 程序设计基础",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "计算机2301"
       ],
@@ -6567,6 +6604,13 @@
       ],
       "room": "博学楼 102",
       "schedule": "周三 10:00–11:40",
+      "slots": [
+        {
+          "day": 3,
+          "period": 2
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -6580,6 +6624,7 @@
       "progress": 46,
       "description": "计算机科学与技术专业课程 · 数据库原理",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "计算机2301"
       ],
@@ -6622,6 +6667,13 @@
       ],
       "room": "博学楼 102",
       "schedule": "周三 14:00–15:40",
+      "slots": [
+        {
+          "day": 3,
+          "period": 3
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -6635,6 +6687,7 @@
       "progress": 62,
       "description": "计算机科学与技术专业课程 · 数据结构",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "计算机2501"
       ],
@@ -6677,6 +6730,13 @@
       ],
       "room": "博学楼 103",
       "schedule": "周四 08:00–09:40",
+      "slots": [
+        {
+          "day": 4,
+          "period": 1
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -6690,6 +6750,7 @@
       "progress": 85,
       "description": "计算机科学与技术专业课程 · 程序设计基础",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "计算机2501"
       ],
@@ -6732,6 +6793,13 @@
       ],
       "room": "博学楼 103",
       "schedule": "周四 10:00–11:40",
+      "slots": [
+        {
+          "day": 4,
+          "period": 2
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -6745,6 +6813,7 @@
       "progress": 46,
       "description": "计算机科学与技术专业课程 · 数据库原理",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "计算机2501"
       ],
@@ -6787,6 +6856,13 @@
       ],
       "room": "博学楼 103",
       "schedule": "周四 14:00–15:40",
+      "slots": [
+        {
+          "day": 4,
+          "period": 3
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -6800,6 +6876,7 @@
       "progress": 62,
       "description": "计算机科学与技术专业课程 · 数据结构",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "计算机2601"
       ],
@@ -6842,6 +6919,13 @@
       ],
       "room": "博学楼 104",
       "schedule": "周五 08:00–09:40",
+      "slots": [
+        {
+          "day": 5,
+          "period": 1
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -6855,6 +6939,7 @@
       "progress": 85,
       "description": "计算机科学与技术专业课程 · 程序设计基础",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "计算机2601"
       ],
@@ -6897,6 +6982,13 @@
       ],
       "room": "博学楼 104",
       "schedule": "周五 10:00–11:40",
+      "slots": [
+        {
+          "day": 5,
+          "period": 2
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -6910,6 +7002,7 @@
       "progress": 46,
       "description": "计算机科学与技术专业课程 · 数据库原理",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "计算机2601"
       ],
@@ -6952,6 +7045,13 @@
       ],
       "room": "博学楼 104",
       "schedule": "周五 14:00–15:40",
+      "slots": [
+        {
+          "day": 5,
+          "period": 3
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -6965,6 +7065,7 @@
       "progress": 62,
       "description": "软件工程专业课程 · 软件设计",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "软件2401"
       ],
@@ -7007,6 +7108,13 @@
       ],
       "room": "博学楼 201",
       "schedule": "周二 08:00–09:40",
+      "slots": [
+        {
+          "day": 2,
+          "period": 1
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -7020,6 +7128,7 @@
       "progress": 85,
       "description": "软件工程专业课程 · 软件测试",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "软件2401"
       ],
@@ -7062,6 +7171,13 @@
       ],
       "room": "博学楼 201",
       "schedule": "周二 10:00–11:40",
+      "slots": [
+        {
+          "day": 2,
+          "period": 2
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -7075,6 +7191,7 @@
       "progress": 46,
       "description": "软件工程专业课程 · 软件项目管理",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "软件2401"
       ],
@@ -7117,6 +7234,13 @@
       ],
       "room": "博学楼 201",
       "schedule": "周二 14:00–15:40",
+      "slots": [
+        {
+          "day": 2,
+          "period": 3
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -7130,6 +7254,7 @@
       "progress": 62,
       "description": "软件工程专业课程 · 软件设计",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "软件2301"
       ],
@@ -7172,6 +7297,13 @@
       ],
       "room": "博学楼 202",
       "schedule": "周三 08:00–09:40",
+      "slots": [
+        {
+          "day": 3,
+          "period": 1
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -7185,6 +7317,7 @@
       "progress": 85,
       "description": "软件工程专业课程 · 软件测试",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "软件2301"
       ],
@@ -7227,6 +7360,13 @@
       ],
       "room": "博学楼 202",
       "schedule": "周三 10:00–11:40",
+      "slots": [
+        {
+          "day": 3,
+          "period": 2
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -7240,6 +7380,7 @@
       "progress": 46,
       "description": "软件工程专业课程 · 软件项目管理",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "软件2301"
       ],
@@ -7282,6 +7423,13 @@
       ],
       "room": "博学楼 202",
       "schedule": "周三 14:00–15:40",
+      "slots": [
+        {
+          "day": 3,
+          "period": 3
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -7295,6 +7443,7 @@
       "progress": 62,
       "description": "软件工程专业课程 · 软件设计",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "软件2501"
       ],
@@ -7337,6 +7486,13 @@
       ],
       "room": "博学楼 203",
       "schedule": "周四 08:00–09:40",
+      "slots": [
+        {
+          "day": 4,
+          "period": 1
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -7350,6 +7506,7 @@
       "progress": 85,
       "description": "软件工程专业课程 · 软件测试",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "软件2501"
       ],
@@ -7392,6 +7549,13 @@
       ],
       "room": "博学楼 203",
       "schedule": "周四 10:00–11:40",
+      "slots": [
+        {
+          "day": 4,
+          "period": 2
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -7405,6 +7569,7 @@
       "progress": 46,
       "description": "软件工程专业课程 · 软件项目管理",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "软件2501"
       ],
@@ -7447,6 +7612,13 @@
       ],
       "room": "博学楼 203",
       "schedule": "周四 14:00–15:40",
+      "slots": [
+        {
+          "day": 4,
+          "period": 3
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -7460,6 +7632,7 @@
       "progress": 62,
       "description": "软件工程专业课程 · 软件设计",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "软件2601"
       ],
@@ -7502,6 +7675,13 @@
       ],
       "room": "博学楼 204",
       "schedule": "周五 08:00–09:40",
+      "slots": [
+        {
+          "day": 5,
+          "period": 1
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -7515,6 +7695,7 @@
       "progress": 85,
       "description": "软件工程专业课程 · 软件测试",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "软件2601"
       ],
@@ -7557,6 +7738,13 @@
       ],
       "room": "博学楼 204",
       "schedule": "周五 10:00–11:40",
+      "slots": [
+        {
+          "day": 5,
+          "period": 2
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -7570,6 +7758,7 @@
       "progress": 46,
       "description": "软件工程专业课程 · 软件项目管理",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "软件2601"
       ],
@@ -7612,6 +7801,13 @@
       ],
       "room": "博学楼 204",
       "schedule": "周五 14:00–15:40",
+      "slots": [
+        {
+          "day": 5,
+          "period": 3
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -7625,6 +7821,7 @@
       "progress": 62,
       "description": "人工智能专业课程 · 机器学习",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "智能2401"
       ],
@@ -7667,6 +7864,13 @@
       ],
       "room": "博学楼 301",
       "schedule": "周二 08:00–09:40",
+      "slots": [
+        {
+          "day": 2,
+          "period": 1
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -7680,6 +7884,7 @@
       "progress": 85,
       "description": "人工智能专业课程 · 人工智能基础",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "智能2401"
       ],
@@ -7722,6 +7927,13 @@
       ],
       "room": "博学楼 301",
       "schedule": "周二 10:00–11:40",
+      "slots": [
+        {
+          "day": 2,
+          "period": 2
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -7735,6 +7947,7 @@
       "progress": 46,
       "description": "人工智能专业课程 · 计算机视觉",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "智能2401"
       ],
@@ -7777,6 +7990,13 @@
       ],
       "room": "博学楼 301",
       "schedule": "周二 14:00–15:40",
+      "slots": [
+        {
+          "day": 2,
+          "period": 3
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -7790,6 +8010,7 @@
       "progress": 62,
       "description": "人工智能专业课程 · 机器学习",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "智能2301"
       ],
@@ -7832,6 +8053,13 @@
       ],
       "room": "博学楼 302",
       "schedule": "周三 08:00–09:40",
+      "slots": [
+        {
+          "day": 3,
+          "period": 1
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -7845,6 +8073,7 @@
       "progress": 85,
       "description": "人工智能专业课程 · 人工智能基础",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "智能2301"
       ],
@@ -7887,6 +8116,13 @@
       ],
       "room": "博学楼 302",
       "schedule": "周三 10:00–11:40",
+      "slots": [
+        {
+          "day": 3,
+          "period": 2
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -7900,6 +8136,7 @@
       "progress": 46,
       "description": "人工智能专业课程 · 计算机视觉",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "智能2301"
       ],
@@ -7942,6 +8179,13 @@
       ],
       "room": "博学楼 302",
       "schedule": "周三 14:00–15:40",
+      "slots": [
+        {
+          "day": 3,
+          "period": 3
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -7955,6 +8199,7 @@
       "progress": 62,
       "description": "人工智能专业课程 · 机器学习",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "智能2501"
       ],
@@ -7997,6 +8242,13 @@
       ],
       "room": "博学楼 303",
       "schedule": "周四 08:00–09:40",
+      "slots": [
+        {
+          "day": 4,
+          "period": 1
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -8010,6 +8262,7 @@
       "progress": 85,
       "description": "人工智能专业课程 · 人工智能基础",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "智能2501"
       ],
@@ -8052,6 +8305,13 @@
       ],
       "room": "博学楼 303",
       "schedule": "周四 10:00–11:40",
+      "slots": [
+        {
+          "day": 4,
+          "period": 2
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -8065,6 +8325,7 @@
       "progress": 46,
       "description": "人工智能专业课程 · 计算机视觉",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "智能2501"
       ],
@@ -8107,6 +8368,13 @@
       ],
       "room": "博学楼 303",
       "schedule": "周四 14:00–15:40",
+      "slots": [
+        {
+          "day": 4,
+          "period": 3
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -8120,6 +8388,7 @@
       "progress": 62,
       "description": "人工智能专业课程 · 机器学习",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "智能2601"
       ],
@@ -8162,6 +8431,13 @@
       ],
       "room": "博学楼 304",
       "schedule": "周五 08:00–09:40",
+      "slots": [
+        {
+          "day": 5,
+          "period": 1
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -8175,6 +8451,7 @@
       "progress": 85,
       "description": "人工智能专业课程 · 人工智能基础",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "智能2601"
       ],
@@ -8217,6 +8494,13 @@
       ],
       "room": "博学楼 304",
       "schedule": "周五 10:00–11:40",
+      "slots": [
+        {
+          "day": 5,
+          "period": 2
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -8230,6 +8514,7 @@
       "progress": 46,
       "description": "人工智能专业课程 · 计算机视觉",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "智能2601"
       ],
@@ -8272,6 +8557,13 @@
       ],
       "room": "博学楼 304",
       "schedule": "周五 14:00–15:40",
+      "slots": [
+        {
+          "day": 5,
+          "period": 3
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -8285,6 +8577,7 @@
       "progress": 62,
       "description": "数据科学与大数据技术专业课程 · 数据分析",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "数据2401"
       ],
@@ -8327,6 +8620,13 @@
       ],
       "room": "博学楼 401",
       "schedule": "周二 08:00–09:40",
+      "slots": [
+        {
+          "day": 2,
+          "period": 1
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -8340,6 +8640,7 @@
       "progress": 85,
       "description": "数据科学与大数据技术专业课程 · 数据采集",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "数据2401"
       ],
@@ -8382,6 +8683,13 @@
       ],
       "room": "博学楼 401",
       "schedule": "周二 10:00–11:40",
+      "slots": [
+        {
+          "day": 2,
+          "period": 2
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -8395,6 +8703,7 @@
       "progress": 46,
       "description": "数据科学与大数据技术专业课程 · 数据可视化",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "数据2401"
       ],
@@ -8437,6 +8746,13 @@
       ],
       "room": "博学楼 401",
       "schedule": "周二 14:00–15:40",
+      "slots": [
+        {
+          "day": 2,
+          "period": 3
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -8450,6 +8766,7 @@
       "progress": 62,
       "description": "数据科学与大数据技术专业课程 · 数据分析",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "数据2301"
       ],
@@ -8492,6 +8809,13 @@
       ],
       "room": "博学楼 402",
       "schedule": "周三 08:00–09:40",
+      "slots": [
+        {
+          "day": 3,
+          "period": 1
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -8505,6 +8829,7 @@
       "progress": 85,
       "description": "数据科学与大数据技术专业课程 · 数据采集",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "数据2301"
       ],
@@ -8547,6 +8872,13 @@
       ],
       "room": "博学楼 402",
       "schedule": "周三 10:00–11:40",
+      "slots": [
+        {
+          "day": 3,
+          "period": 2
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -8560,6 +8892,7 @@
       "progress": 46,
       "description": "数据科学与大数据技术专业课程 · 数据可视化",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "数据2301"
       ],
@@ -8602,6 +8935,13 @@
       ],
       "room": "博学楼 402",
       "schedule": "周三 14:00–15:40",
+      "slots": [
+        {
+          "day": 3,
+          "period": 3
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -8615,6 +8955,7 @@
       "progress": 62,
       "description": "数据科学与大数据技术专业课程 · 数据分析",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "数据2501"
       ],
@@ -8657,6 +8998,13 @@
       ],
       "room": "博学楼 403",
       "schedule": "周四 08:00–09:40",
+      "slots": [
+        {
+          "day": 4,
+          "period": 1
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -8670,6 +9018,7 @@
       "progress": 85,
       "description": "数据科学与大数据技术专业课程 · 数据采集",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "数据2501"
       ],
@@ -8712,6 +9061,13 @@
       ],
       "room": "博学楼 403",
       "schedule": "周四 10:00–11:40",
+      "slots": [
+        {
+          "day": 4,
+          "period": 2
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -8725,6 +9081,7 @@
       "progress": 46,
       "description": "数据科学与大数据技术专业课程 · 数据可视化",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "数据2501"
       ],
@@ -8767,6 +9124,13 @@
       ],
       "room": "博学楼 403",
       "schedule": "周四 14:00–15:40",
+      "slots": [
+        {
+          "day": 4,
+          "period": 3
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -8780,6 +9144,7 @@
       "progress": 62,
       "description": "数据科学与大数据技术专业课程 · 数据分析",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "数据2601"
       ],
@@ -8822,6 +9187,13 @@
       ],
       "room": "博学楼 404",
       "schedule": "周五 08:00–09:40",
+      "slots": [
+        {
+          "day": 5,
+          "period": 1
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -8835,6 +9207,7 @@
       "progress": 85,
       "description": "数据科学与大数据技术专业课程 · 数据采集",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "数据2601"
       ],
@@ -8877,6 +9250,13 @@
       ],
       "room": "博学楼 404",
       "schedule": "周五 10:00–11:40",
+      "slots": [
+        {
+          "day": 5,
+          "period": 2
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -8890,6 +9270,7 @@
       "progress": 46,
       "description": "数据科学与大数据技术专业课程 · 数据可视化",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "数据2601"
       ],
@@ -8932,6 +9313,13 @@
       ],
       "room": "博学楼 404",
       "schedule": "周五 14:00–15:40",
+      "slots": [
+        {
+          "day": 5,
+          "period": 3
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -8945,6 +9333,7 @@
       "progress": 62,
       "description": "网络工程专业课程 · 网络协议",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "网络2401"
       ],
@@ -8987,6 +9376,13 @@
       ],
       "room": "博学楼 501",
       "schedule": "周二 08:00–09:40",
+      "slots": [
+        {
+          "day": 2,
+          "period": 1
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -9000,6 +9396,7 @@
       "progress": 85,
       "description": "网络工程专业课程 · 网络基础",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "网络2401"
       ],
@@ -9042,6 +9439,13 @@
       ],
       "room": "博学楼 501",
       "schedule": "周二 10:00–11:40",
+      "slots": [
+        {
+          "day": 2,
+          "period": 2
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -9055,6 +9459,7 @@
       "progress": 46,
       "description": "网络工程专业课程 · 网络运维",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "网络2401"
       ],
@@ -9097,6 +9502,13 @@
       ],
       "room": "博学楼 501",
       "schedule": "周二 14:00–15:40",
+      "slots": [
+        {
+          "day": 2,
+          "period": 3
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -9110,6 +9522,7 @@
       "progress": 62,
       "description": "网络工程专业课程 · 网络协议",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "网络2301"
       ],
@@ -9152,6 +9565,13 @@
       ],
       "room": "博学楼 502",
       "schedule": "周三 08:00–09:40",
+      "slots": [
+        {
+          "day": 3,
+          "period": 1
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -9165,6 +9585,7 @@
       "progress": 85,
       "description": "网络工程专业课程 · 网络基础",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "网络2301"
       ],
@@ -9207,6 +9628,13 @@
       ],
       "room": "博学楼 502",
       "schedule": "周三 10:00–11:40",
+      "slots": [
+        {
+          "day": 3,
+          "period": 2
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -9220,6 +9648,7 @@
       "progress": 46,
       "description": "网络工程专业课程 · 网络运维",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "网络2301"
       ],
@@ -9262,6 +9691,13 @@
       ],
       "room": "博学楼 502",
       "schedule": "周三 14:00–15:40",
+      "slots": [
+        {
+          "day": 3,
+          "period": 3
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -9275,6 +9711,7 @@
       "progress": 62,
       "description": "网络工程专业课程 · 网络协议",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "网络2501"
       ],
@@ -9317,6 +9754,13 @@
       ],
       "room": "博学楼 503",
       "schedule": "周四 08:00–09:40",
+      "slots": [
+        {
+          "day": 4,
+          "period": 1
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -9330,6 +9774,7 @@
       "progress": 85,
       "description": "网络工程专业课程 · 网络基础",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "网络2501"
       ],
@@ -9372,6 +9817,13 @@
       ],
       "room": "博学楼 503",
       "schedule": "周四 10:00–11:40",
+      "slots": [
+        {
+          "day": 4,
+          "period": 2
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -9385,6 +9837,7 @@
       "progress": 46,
       "description": "网络工程专业课程 · 网络运维",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "网络2501"
       ],
@@ -9427,6 +9880,13 @@
       ],
       "room": "博学楼 503",
       "schedule": "周四 14:00–15:40",
+      "slots": [
+        {
+          "day": 4,
+          "period": 3
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -9440,6 +9900,7 @@
       "progress": 62,
       "description": "网络工程专业课程 · 网络协议",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "网络2601"
       ],
@@ -9482,6 +9943,13 @@
       ],
       "room": "博学楼 504",
       "schedule": "周五 08:00–09:40",
+      "slots": [
+        {
+          "day": 5,
+          "period": 1
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -9495,6 +9963,7 @@
       "progress": 85,
       "description": "网络工程专业课程 · 网络基础",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "网络2601"
       ],
@@ -9537,6 +10006,13 @@
       ],
       "room": "博学楼 504",
       "schedule": "周五 10:00–11:40",
+      "slots": [
+        {
+          "day": 5,
+          "period": 2
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
@@ -9550,6 +10026,7 @@
       "progress": 46,
       "description": "网络工程专业课程 · 网络运维",
       "prerequisites": [],
+      "category": "必修",
       "classNames": [
         "网络2601"
       ],
@@ -9592,11 +10069,513 @@
       ],
       "room": "博学楼 504",
       "schedule": "周五 14:00–15:40",
+      "slots": [
+        {
+          "day": 5,
+          "period": 3
+        }
+      ],
+      "waitlist": [],
       "weights": {
         "regular": 30,
         "midterm": 20,
         "final": 50
       }
+    },
+    {
+      "id": "EL101",
+      "name": "算法竞赛实战",
+      "category": "选修",
+      "credits": 2,
+      "progress": 40,
+      "room": "博学楼 601",
+      "schedule": "周一 19:00–20:40",
+      "teacherIds": [
+        "T001",
+        "T002",
+        "T003"
+      ],
+      "prerequisites": [
+        "CS101"
+      ],
+      "capacity": 25,
+      "studentIds": [
+        "20240002",
+        "20240003",
+        "20240004",
+        "20240005",
+        "20240006",
+        "20240007",
+        "20240008",
+        "20240009",
+        "20240011",
+        "20240012",
+        "20240013",
+        "20240014",
+        "20240015",
+        "20240016",
+        "20240017",
+        "20240018",
+        "20240019",
+        "20240020",
+        "20240021",
+        "20240022",
+        "20240023",
+        "20240024",
+        "20240025",
+        "20240026",
+        "20240027"
+      ],
+      "waitlist": [
+        "20240028",
+        "20240029"
+      ],
+      "description": "聚焦贪心、动态规划与图论竞赛题型训练（满额示例，支持加入候补与退课自动递补）。",
+      "classNames": [],
+      "individualIds": [
+        "20240002",
+        "20240003",
+        "20240004",
+        "20240005",
+        "20240006",
+        "20240007",
+        "20240008",
+        "20240009",
+        "20240011",
+        "20240012",
+        "20240013",
+        "20240014",
+        "20240015",
+        "20240016",
+        "20240017",
+        "20240018",
+        "20240019",
+        "20240020",
+        "20240021",
+        "20240022",
+        "20240023",
+        "20240024",
+        "20240025",
+        "20240026",
+        "20240027"
+      ],
+      "slots": [
+        {
+          "day": 1,
+          "period": 5
+        }
+      ],
+      "weights": {
+        "regular": 30,
+        "midterm": 20,
+        "final": 50
+      },
+      "evaluationOpen": true
+    },
+    {
+      "id": "EL102",
+      "name": "Python 工程与自动化",
+      "category": "选修",
+      "credits": 2,
+      "progress": 55,
+      "room": "博学楼 602",
+      "schedule": "周二 19:00–20:40",
+      "teacherIds": [
+        "T007",
+        "T008",
+        "T009"
+      ],
+      "prerequisites": [],
+      "capacity": 30,
+      "studentIds": [
+        "20240001",
+        "20230101",
+        "20230102",
+        "20230103",
+        "20230104",
+        "20230105",
+        "20230106",
+        "20230107",
+        "20230108",
+        "20230109",
+        "20230110",
+        "20230111",
+        "20230112",
+        "20230113",
+        "20230114",
+        "20230115",
+        "20230116",
+        "20230117",
+        "20230118",
+        "20230119",
+        "20230120",
+        "20230121",
+        "20230122",
+        "20230123"
+      ],
+      "waitlist": [],
+      "description": "基于 Python 标准库构建测试、数据处理与自动化工具链（演示学生 20240001 已选）。",
+      "classNames": [],
+      "individualIds": [
+        "20240001",
+        "20230101",
+        "20230102",
+        "20230103",
+        "20230104",
+        "20230105",
+        "20230106",
+        "20230107",
+        "20230108",
+        "20230109",
+        "20230110",
+        "20230111",
+        "20230112",
+        "20230113",
+        "20230114",
+        "20230115",
+        "20230116",
+        "20230117",
+        "20230118",
+        "20230119",
+        "20230120",
+        "20230121",
+        "20230122",
+        "20230123"
+      ],
+      "slots": [
+        {
+          "day": 2,
+          "period": 5
+        }
+      ],
+      "weights": {
+        "regular": 30,
+        "midterm": 20,
+        "final": 50
+      },
+      "evaluationOpen": true
+    },
+    {
+      "id": "EL103",
+      "name": "前端交互与可视化设计",
+      "category": "选修",
+      "credits": 2,
+      "progress": 50,
+      "room": "博学楼 603",
+      "schedule": "周二 19:00–20:40",
+      "teacherIds": [
+        "T010",
+        "T011",
+        "T012"
+      ],
+      "prerequisites": [],
+      "capacity": 30,
+      "studentIds": [
+        "20250101",
+        "20250102",
+        "20250103",
+        "20250104",
+        "20250105",
+        "20250106",
+        "20250107",
+        "20250108",
+        "20250109",
+        "20250110",
+        "20250111",
+        "20250112",
+        "20250113",
+        "20250114",
+        "20250115",
+        "20250116",
+        "20250117",
+        "20250118",
+        "20250119",
+        "20250120",
+        "20250121",
+        "20250122"
+      ],
+      "waitlist": [],
+      "description": "面向 Web 应用的交互设计、SVG 图表与响应式页面实践（与 EL102 同在周二晚间，可用于演示时间冲突）。",
+      "classNames": [],
+      "individualIds": [
+        "20250101",
+        "20250102",
+        "20250103",
+        "20250104",
+        "20250105",
+        "20250106",
+        "20250107",
+        "20250108",
+        "20250109",
+        "20250110",
+        "20250111",
+        "20250112",
+        "20250113",
+        "20250114",
+        "20250115",
+        "20250116",
+        "20250117",
+        "20250118",
+        "20250119",
+        "20250120",
+        "20250121",
+        "20250122"
+      ],
+      "slots": [
+        {
+          "day": 2,
+          "period": 5
+        }
+      ],
+      "weights": {
+        "regular": 30,
+        "midterm": 20,
+        "final": 50
+      },
+      "evaluationOpen": true
+    },
+    {
+      "id": "EL104",
+      "name": "深度学习前沿专题",
+      "category": "选修",
+      "credits": 2,
+      "progress": 35,
+      "room": "博学楼 604",
+      "schedule": "周三 19:00–20:40",
+      "teacherIds": [
+        "T013",
+        "T014",
+        "T015"
+      ],
+      "prerequisites": [
+        "AI24-2"
+      ],
+      "capacity": 30,
+      "studentIds": [
+        "20240301",
+        "20240302",
+        "20240303",
+        "20240304",
+        "20240305",
+        "20240306",
+        "20240307",
+        "20240308",
+        "20240309",
+        "20240310",
+        "20240311",
+        "20240312",
+        "20240313",
+        "20240314",
+        "20240315",
+        "20240316",
+        "20240317",
+        "20240318",
+        "20240319",
+        "20240320",
+        "20240321",
+        "20240322"
+      ],
+      "waitlist": [],
+      "description": "涵盖注意力机制、多模态表征与模型微调（需先修通过《人工智能基础》）。",
+      "classNames": [],
+      "individualIds": [
+        "20240301",
+        "20240302",
+        "20240303",
+        "20240304",
+        "20240305",
+        "20240306",
+        "20240307",
+        "20240308",
+        "20240309",
+        "20240310",
+        "20240311",
+        "20240312",
+        "20240313",
+        "20240314",
+        "20240315",
+        "20240316",
+        "20240317",
+        "20240318",
+        "20240319",
+        "20240320",
+        "20240321",
+        "20240322"
+      ],
+      "slots": [
+        {
+          "day": 3,
+          "period": 5
+        }
+      ],
+      "weights": {
+        "regular": 30,
+        "midterm": 20,
+        "final": 50
+      },
+      "evaluationOpen": true
+    },
+    {
+      "id": "EL105",
+      "name": "数据叙事与商业分析",
+      "category": "选修",
+      "credits": 2,
+      "progress": 45,
+      "room": "博学楼 605",
+      "schedule": "周四 19:00–20:40",
+      "teacherIds": [
+        "T019",
+        "T020",
+        "T021"
+      ],
+      "prerequisites": [],
+      "capacity": 35,
+      "studentIds": [
+        "20260101",
+        "20260102",
+        "20260103",
+        "20260104",
+        "20260105",
+        "20260106",
+        "20260107",
+        "20260108",
+        "20260109",
+        "20260110",
+        "20260111",
+        "20260112",
+        "20260113",
+        "20260114",
+        "20260115",
+        "20260116",
+        "20260117",
+        "20260118",
+        "20260119",
+        "20260120",
+        "20260121",
+        "20260122",
+        "20260123"
+      ],
+      "waitlist": [],
+      "description": "从指标拆解到可视化表达，培养面向真实业务场景的数据分析能力。",
+      "classNames": [],
+      "individualIds": [
+        "20260101",
+        "20260102",
+        "20260103",
+        "20260104",
+        "20260105",
+        "20260106",
+        "20260107",
+        "20260108",
+        "20260109",
+        "20260110",
+        "20260111",
+        "20260112",
+        "20260113",
+        "20260114",
+        "20260115",
+        "20260116",
+        "20260117",
+        "20260118",
+        "20260119",
+        "20260120",
+        "20260121",
+        "20260122",
+        "20260123"
+      ],
+      "slots": [
+        {
+          "day": 4,
+          "period": 5
+        }
+      ],
+      "weights": {
+        "regular": 30,
+        "midterm": 20,
+        "final": 50
+      },
+      "evaluationOpen": true
+    },
+    {
+      "id": "EL106",
+      "name": "网络安全攻防实训",
+      "category": "选修",
+      "credits": 2,
+      "progress": 48,
+      "room": "博学楼 606",
+      "schedule": "周五 16:00–17:40",
+      "teacherIds": [
+        "T025",
+        "T026",
+        "T027"
+      ],
+      "prerequisites": [
+        "CS201"
+      ],
+      "capacity": 30,
+      "studentIds": [
+        "20240002",
+        "20240003",
+        "20240004",
+        "20240005",
+        "20240006",
+        "20240007",
+        "20240008",
+        "20240009",
+        "20240010",
+        "20240011",
+        "20240012",
+        "20240013",
+        "20240014",
+        "20240015",
+        "20240016",
+        "20240017",
+        "20240018",
+        "20240019",
+        "20240020",
+        "20240021",
+        "20240022",
+        "20240023"
+      ],
+      "waitlist": [],
+      "description": "以 Web 安全、身份鉴权与日志审计为核心的攻防实战（需先修通过《数据结构》）。",
+      "classNames": [],
+      "individualIds": [
+        "20240002",
+        "20240003",
+        "20240004",
+        "20240005",
+        "20240006",
+        "20240007",
+        "20240008",
+        "20240009",
+        "20240010",
+        "20240011",
+        "20240012",
+        "20240013",
+        "20240014",
+        "20240015",
+        "20240016",
+        "20240017",
+        "20240018",
+        "20240019",
+        "20240020",
+        "20240021",
+        "20240022",
+        "20240023"
+      ],
+      "slots": [
+        {
+          "day": 5,
+          "period": 4
+        }
+      ],
+      "weights": {
+        "regular": 30,
+        "midterm": 20,
+        "final": 50
+      },
+      "evaluationOpen": true
     }
   ],
   "grades": [
@@ -10230,7 +11209,8 @@
       "courseId": "CS301",
       "regular": 82,
       "midterm": 66,
-      "final": 52
+      "final": 52,
+      "examStatus": "缺考"
     },
     {
       "id": "CS301:20240020",
@@ -10238,7 +11218,8 @@
       "courseId": "CS301",
       "regular": 95,
       "midterm": 77,
-      "final": 69
+      "final": 69,
+      "examStatus": "缺考"
     },
     {
       "id": "CS301:20240021",
@@ -24038,7 +25019,10 @@
       "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
       "submittedAt": "2026-10-09 18:30",
       "score": 78,
-      "feedback": "实现完整，建议补充异常输入测试。"
+      "feedback": "实现完整，建议补充异常输入测试。",
+      "status": "已批改",
+      "revision": 1,
+      "history": []
     },
     {
       "id": "A002:20240002",
@@ -24047,7 +25031,10 @@
       "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
       "submittedAt": "2026-10-09 18:30",
       "score": 79,
-      "feedback": "实现完整，建议补充异常输入测试。"
+      "feedback": "实现完整，建议补充异常输入测试。",
+      "status": "已批改",
+      "revision": 1,
+      "history": []
     },
     {
       "id": "A002:20240003",
@@ -24056,7 +25043,10 @@
       "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
       "submittedAt": "2026-10-09 18:30",
       "score": 80,
-      "feedback": "实现完整，建议补充异常输入测试。"
+      "feedback": "实现完整，建议补充异常输入测试。",
+      "status": "已批改",
+      "revision": 1,
+      "history": []
     },
     {
       "id": "A002:20240004",
@@ -24065,7 +25055,10 @@
       "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
       "submittedAt": "2026-10-09 18:30",
       "score": 81,
-      "feedback": "实现完整，建议补充异常输入测试。"
+      "feedback": "实现完整，建议补充异常输入测试。",
+      "status": "已批改",
+      "revision": 1,
+      "history": []
     },
     {
       "id": "A002:20240005",
@@ -24074,7 +25067,10 @@
       "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
       "submittedAt": "2026-10-09 18:30",
       "score": 82,
-      "feedback": "实现完整，建议补充异常输入测试。"
+      "feedback": "实现完整，建议补充异常输入测试。",
+      "status": "已批改",
+      "revision": 1,
+      "history": []
     },
     {
       "id": "A002:20240006",
@@ -24083,7 +25079,10 @@
       "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
       "submittedAt": "2026-10-09 18:30",
       "score": 83,
-      "feedback": "实现完整，建议补充异常输入测试。"
+      "feedback": "实现完整，建议补充异常输入测试。",
+      "status": "已批改",
+      "revision": 1,
+      "history": []
     },
     {
       "id": "A002:20240007",
@@ -24092,7 +25091,10 @@
       "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
       "submittedAt": "2026-10-09 18:30",
       "score": 84,
-      "feedback": "实现完整，建议补充异常输入测试。"
+      "feedback": "实现完整，建议补充异常输入测试。",
+      "status": "已批改",
+      "revision": 1,
+      "history": []
     },
     {
       "id": "A002:20240008",
@@ -24101,7 +25103,10 @@
       "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
       "submittedAt": "2026-10-09 18:30",
       "score": 85,
-      "feedback": "实现完整，建议补充异常输入测试。"
+      "feedback": "实现完整，建议补充异常输入测试。",
+      "status": "已批改",
+      "revision": 1,
+      "history": []
     },
     {
       "id": "A002:20240009",
@@ -24110,7 +25115,10 @@
       "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
       "submittedAt": "2026-10-09 18:30",
       "score": 86,
-      "feedback": "实现完整，建议补充异常输入测试。"
+      "feedback": "实现完整，建议补充异常输入测试。",
+      "status": "已批改",
+      "revision": 1,
+      "history": []
     },
     {
       "id": "A002:20240010",
@@ -24119,7 +25127,10 @@
       "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
       "submittedAt": "2026-10-09 18:30",
       "score": 87,
-      "feedback": "实现完整，建议补充异常输入测试。"
+      "feedback": "实现完整，建议补充异常输入测试。",
+      "status": "已批改",
+      "revision": 1,
+      "history": []
     },
     {
       "id": "A002:20240011",
@@ -24128,7 +25139,10 @@
       "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
       "submittedAt": "2026-10-09 18:30",
       "score": 88,
-      "feedback": "实现完整，建议补充异常输入测试。"
+      "feedback": "实现完整，建议补充异常输入测试。",
+      "status": "已批改",
+      "revision": 1,
+      "history": []
     },
     {
       "id": "A002:20240012",
@@ -24137,7 +25151,10 @@
       "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
       "submittedAt": "2026-10-09 18:30",
       "score": 89,
-      "feedback": "实现完整，建议补充异常输入测试。"
+      "feedback": "实现完整，建议补充异常输入测试。",
+      "status": "已批改",
+      "revision": 1,
+      "history": []
     },
     {
       "id": "A002:20240013",
@@ -24146,7 +25163,10 @@
       "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
       "submittedAt": "2026-10-09 18:30",
       "score": 90,
-      "feedback": "实现完整，建议补充异常输入测试。"
+      "feedback": "实现完整，建议补充异常输入测试。",
+      "status": "已批改",
+      "revision": 1,
+      "history": []
     },
     {
       "id": "A002:20240014",
@@ -24155,7 +25175,10 @@
       "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
       "submittedAt": "2026-10-09 18:30",
       "score": 91,
-      "feedback": "实现完整，建议补充异常输入测试。"
+      "feedback": "实现完整，建议补充异常输入测试。",
+      "status": "已批改",
+      "revision": 1,
+      "history": []
     },
     {
       "id": "A002:20240015",
@@ -24164,7 +25187,10 @@
       "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
       "submittedAt": "2026-10-09 18:30",
       "score": 92,
-      "feedback": "实现完整，建议补充异常输入测试。"
+      "feedback": "实现完整，建议补充异常输入测试。",
+      "status": "已批改",
+      "revision": 1,
+      "history": []
     },
     {
       "id": "A002:20240016",
@@ -24173,7 +25199,10 @@
       "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
       "submittedAt": "2026-10-09 18:30",
       "score": 93,
-      "feedback": "实现完整，建议补充异常输入测试。"
+      "feedback": "实现完整，建议补充异常输入测试。",
+      "status": "已批改",
+      "revision": 1,
+      "history": []
     },
     {
       "id": "A002:20240017",
@@ -24182,7 +25211,10 @@
       "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
       "submittedAt": "2026-10-09 18:30",
       "score": 94,
-      "feedback": "实现完整，建议补充异常输入测试。"
+      "feedback": "实现完整，建议补充异常输入测试。",
+      "status": "已批改",
+      "revision": 1,
+      "history": []
     },
     {
       "id": "A002:20240018",
@@ -24191,7 +25223,10 @@
       "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
       "submittedAt": "2026-10-09 18:30",
       "score": 95,
-      "feedback": "实现完整，建议补充异常输入测试。"
+      "feedback": "实现完整，建议补充异常输入测试。",
+      "status": "已批改",
+      "revision": 1,
+      "history": []
     },
     {
       "id": "A002:20240019",
@@ -24200,7 +25235,10 @@
       "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
       "submittedAt": "2026-10-09 18:30",
       "score": null,
-      "feedback": ""
+      "feedback": "",
+      "status": "已提交",
+      "revision": 1,
+      "history": []
     },
     {
       "id": "A002:20240020",
@@ -24209,7 +25247,10 @@
       "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
       "submittedAt": "2026-10-09 18:30",
       "score": null,
-      "feedback": ""
+      "feedback": "",
+      "status": "已提交",
+      "revision": 1,
+      "history": []
     },
     {
       "id": "A002:20240021",
@@ -24218,7 +25259,10 @@
       "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
       "submittedAt": "2026-10-09 18:30",
       "score": null,
-      "feedback": ""
+      "feedback": "",
+      "status": "已提交",
+      "revision": 1,
+      "history": []
     },
     {
       "id": "A002:20240022",
@@ -24227,7 +25271,10 @@
       "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
       "submittedAt": "2026-10-09 18:30",
       "score": null,
-      "feedback": ""
+      "feedback": "",
+      "status": "已提交",
+      "revision": 1,
+      "history": []
     },
     {
       "id": "A002:20240023",
@@ -24236,7 +25283,10 @@
       "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
       "submittedAt": "2026-10-09 18:30",
       "score": null,
-      "feedback": ""
+      "feedback": "",
+      "status": "已提交",
+      "revision": 1,
+      "history": []
     },
     {
       "id": "A002:20240024",
@@ -24245,7 +25295,10 @@
       "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
       "submittedAt": "2026-10-09 18:30",
       "score": null,
-      "feedback": ""
+      "feedback": "",
+      "status": "已提交",
+      "revision": 1,
+      "history": []
     },
     {
       "id": "A002:20240025",
@@ -24254,7 +25307,10 @@
       "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
       "submittedAt": "2026-10-09 18:30",
       "score": null,
-      "feedback": ""
+      "feedback": "",
+      "status": "已提交",
+      "revision": 1,
+      "history": []
     },
     {
       "id": "A002:20240026",
@@ -24263,7 +25319,10 @@
       "content": "使用顺序栈完成表达式求值，已验证括号匹配和运算优先级。时间复杂度 O(n)。",
       "submittedAt": "2026-10-09 18:30",
       "score": null,
-      "feedback": ""
+      "feedback": "",
+      "status": "已提交",
+      "revision": 1,
+      "history": []
     },
     {
       "id": "A001:20240001",
@@ -24272,7 +25331,23 @@
       "content": "使用递归完成二叉树遍历，时间复杂度 O(n)，空间复杂度 O(h)。",
       "submittedAt": "2026-10-12 20:15",
       "score": null,
-      "feedback": ""
+      "feedback": "请补充非递归中序遍历代码与空树边界测试用例后重新提交。",
+      "status": "需修改",
+      "graceUntil": "2027-02-28T23:59",
+      "revision": 1,
+      "history": [
+        {
+          "revision": 1,
+          "submittedAt": "2026-10-12 20:15",
+          "content": "使用递归完成二叉树遍历，时间复杂度 O(n)，空间复杂度 O(h)。",
+          "link": "",
+          "attachment": null,
+          "status": "需修改",
+          "feedback": "请补充非递归中序遍历代码与空树边界测试用例后重新提交。",
+          "returnedAt": "2026-10-13 09:00",
+          "returnedBy": "陈明"
+        }
+      ]
     },
     {
       "id": "A001:20240002",
@@ -24281,7 +25356,11 @@
       "content": "使用递归完成二叉树遍历，时间复杂度 O(n)，空间复杂度 O(h)。",
       "submittedAt": "2026-10-12 20:15",
       "score": null,
-      "feedback": ""
+      "feedback": "",
+      "status": "已提交",
+      "graceUntil": "",
+      "revision": 1,
+      "history": []
     },
     {
       "id": "A001:20240003",
@@ -24290,7 +25369,11 @@
       "content": "使用递归完成二叉树遍历，时间复杂度 O(n)，空间复杂度 O(h)。",
       "submittedAt": "2026-10-12 20:15",
       "score": null,
-      "feedback": ""
+      "feedback": "",
+      "status": "已提交",
+      "graceUntil": "",
+      "revision": 1,
+      "history": []
     },
     {
       "id": "A001:20240004",
@@ -24299,7 +25382,11 @@
       "content": "使用递归完成二叉树遍历，时间复杂度 O(n)，空间复杂度 O(h)。",
       "submittedAt": "2026-10-12 20:15",
       "score": null,
-      "feedback": ""
+      "feedback": "",
+      "status": "已提交",
+      "graceUntil": "",
+      "revision": 1,
+      "history": []
     },
     {
       "id": "A001:20240005",
@@ -24308,7 +25395,11 @@
       "content": "使用递归完成二叉树遍历，时间复杂度 O(n)，空间复杂度 O(h)。",
       "submittedAt": "2026-10-12 20:15",
       "score": null,
-      "feedback": ""
+      "feedback": "",
+      "status": "已提交",
+      "graceUntil": "",
+      "revision": 1,
+      "history": []
     },
     {
       "id": "A001:20240006",
@@ -24317,7 +25408,11 @@
       "content": "使用递归完成二叉树遍历，时间复杂度 O(n)，空间复杂度 O(h)。",
       "submittedAt": "2026-10-12 20:15",
       "score": null,
-      "feedback": ""
+      "feedback": "",
+      "status": "已提交",
+      "graceUntil": "",
+      "revision": 1,
+      "history": []
     },
     {
       "id": "A001:20240007",
@@ -24326,7 +25421,11 @@
       "content": "使用递归完成二叉树遍历，时间复杂度 O(n)，空间复杂度 O(h)。",
       "submittedAt": "2026-10-12 20:15",
       "score": null,
-      "feedback": ""
+      "feedback": "",
+      "status": "已提交",
+      "graceUntil": "",
+      "revision": 1,
+      "history": []
     },
     {
       "id": "A001:20240008",
@@ -24335,7 +25434,11 @@
       "content": "使用递归完成二叉树遍历，时间复杂度 O(n)，空间复杂度 O(h)。",
       "submittedAt": "2026-10-12 20:15",
       "score": null,
-      "feedback": ""
+      "feedback": "",
+      "status": "已提交",
+      "graceUntil": "",
+      "revision": 1,
+      "history": []
     }
   ],
   "attendance": [
@@ -24624,13 +25727,1764 @@
     }
   ],
   "deliveries": [],
+  "examPlans": [
+    {
+      "id": "CS101",
+      "courseId": "CS101",
+      "regularAt": "2026-12-01T08:00",
+      "confirmFrom": "2026-12-02T08:00",
+      "confirmUntil": "2026-12-15T18:00",
+      "examAt": "2026-12-20T10:00",
+      "room": "博学楼 B205"
+    },
+    {
+      "id": "CS201",
+      "courseId": "CS201",
+      "regularAt": "2027-01-08T08:00",
+      "confirmFrom": "2027-01-09T08:00",
+      "confirmUntil": "2027-01-13T18:00",
+      "examAt": "2027-01-20T10:00",
+      "room": "博学楼 A301"
+    }
+  ],
+  "examCases": [],
+  "evaluations": [],
+  "enrollmentWindows": [
+    {
+      "id": "default",
+      "open": true,
+      "startAt": "2026-09-01T08:00",
+      "endAt": "2027-02-28T23:59"
+    }
+  ],
+  "resources": [
+    {
+      "id": "RES001",
+      "courseId": "CS201",
+      "chapter": "第三章 树与二叉树",
+      "title": "二叉树遍历与递归复杂度讲义",
+      "kind": "text",
+      "content": "1. 遍历顺序：先序（根左右）、中序（左根右）、后序（左右根）、层序（队列 BFS）。\n2. 复杂度：每个节点恰好访问一次，时间复杂度 O(n)；递归栈空间 O(h)，平衡树为 O(log n)，退化链表为 O(n)。\n3. 边界检查：实现时务必优先处理 root is None。",
+      "url": "",
+      "attachment": null,
+      "authorId": "T001",
+      "authorName": "陈明",
+      "createdAt": "2026-10-12 09:30",
+      "updatedAt": "2026-10-12 09:30"
+    },
+    {
+      "id": "RES002",
+      "courseId": "CS201",
+      "chapter": "第三章 树与二叉树",
+      "title": "非递归遍历代码模板（可在线预览与下载）",
+      "kind": "file",
+      "content": "实验三参考代码框架，支持在线预览或下载到本地运行。",
+      "url": "",
+      "attachment": {
+        "id": "FSEED001",
+        "name": "tree_traversal.py",
+        "mime": "text/plain",
+        "size": 420,
+        "inlineText": "# 二叉树三种遍历参考模板 (CS201)\nclass Node:\n    def __init__(self, val, left=None, right=None):\n        self.val, self.left, self.right = val, left, right\n\ndef inorder_iter(root):\n    stack, out, cur = [], [], root\n    while cur or stack:\n        while cur:\n            stack.append(cur)\n            cur = cur.left\n        cur = stack.pop()\n        out.append(cur.val)\n        cur = cur.right\n    return out\n"
+      },
+      "authorId": "T001",
+      "authorName": "陈明",
+      "createdAt": "2026-10-12 10:15",
+      "updatedAt": "2026-10-12 10:15"
+    },
+    {
+      "id": "RES003",
+      "courseId": "CS201",
+      "chapter": "拓展参考",
+      "title": "VisuAlgo 数据结构与算法交互动画",
+      "kind": "link",
+      "content": "适合课后直观观察二叉树、堆、拓扑排序和图遍历过程。",
+      "url": "https://visualgo.net/zh",
+      "attachment": null,
+      "authorId": "T002",
+      "authorName": "李文静",
+      "createdAt": "2026-10-13 11:00",
+      "updatedAt": "2026-10-13 11:00"
+    },
+    {
+      "id": "RES004",
+      "courseId": "CS101",
+      "chapter": "第二章 函数与内存",
+      "title": "值传递与引用语义学习笔记",
+      "kind": "text",
+      "content": "区分栈帧生命周期与堆对象引用，有助于理解后续《数据结构》中的链表与树节点指针操作。",
+      "url": "",
+      "attachment": null,
+      "authorId": "T001",
+      "authorName": "陈明",
+      "createdAt": "2026-10-10 14:20",
+      "updatedAt": "2026-10-10 14:20"
+    },
+    {
+      "id": "RES005",
+      "courseId": "CS301",
+      "chapter": "第四章 事务与并发控制",
+      "title": "事务隔离级别速查表",
+      "kind": "file",
+      "content": "考前复习用速查清单。",
+      "url": "",
+      "attachment": {
+        "id": "FSEED002",
+        "name": "isolation_levels.md",
+        "mime": "text/markdown",
+        "size": 240,
+        "inlineText": "# SQL 事务隔离级别速查 (CS301)\n- READ UNCOMMITTED：可能出现脏读、不可重复读、幻读\n- READ COMMITTED：避免脏读\n- REPEATABLE READ：避免脏读与不可重复读\n- SERIALIZABLE：最高隔离级别，串行执行\n"
+      },
+      "authorId": "T003",
+      "authorName": "王宇航",
+      "createdAt": "2026-10-14 15:00",
+      "updatedAt": "2026-10-14 15:00"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "QZ001",
+      "courseId": "CS201",
+      "title": "第三章随堂测验：树与二叉树",
+      "description": "涵盖二叉树高度、遍历顺序与最小堆性质，提交后自动判分并显示解析。",
+      "durationMinutes": 15,
+      "deadline": "2027-02-28T23:59",
+      "published": true,
+      "teacherId": "T001",
+      "createdAt": "2026-10-12 10:30",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "prompt": "具有 n 个节点的完全二叉树的高度为？",
+          "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n log n)"
+          ],
+          "answer": [
+            1
+          ],
+          "points": 25,
+          "explanation": "完全二叉树除最后一层外均为满层，高度为 floor(log2 n) + 1，即 O(log n)。"
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "prompt": "对二叉搜索树（BST）进行哪种遍历可以得到递增有序序列？",
+          "options": [
+            "先序遍历",
+            "中序遍历",
+            "后序遍历",
+            "层序遍历"
+          ],
+          "answer": [
+            1
+          ],
+          "points": 25,
+          "explanation": "BST 满足左子树 < 根 < 右子树，因此中序遍历输出严格有序序列。"
+        },
+        {
+          "id": "q3",
+          "type": "multiple",
+          "prompt": "以下哪些数据结构常用于非递归遍历或优先队列调度？（多选）",
+          "options": [
+            "栈（Stack）",
+            "队列（Queue）",
+            "最小堆（MinHeap）",
+            "无序单链表"
+          ],
+          "answer": [
+            0,
+            1,
+            2
+          ],
+          "points": 30,
+          "explanation": "栈用于 DFS 非递归遍历，队列用于 BFS 层序遍历，最小堆用于优先级调度。"
+        },
+        {
+          "id": "q4",
+          "type": "judge",
+          "prompt": "判断：任意一棵非空二叉树中，度为 0 的叶子节点数总比度为 2 的节点数多 1。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": [
+            0
+          ],
+          "points": 20,
+          "explanation": "由节点总数与边数关系 n0 + n1 + n2 = n1 + 2*n2 + 1 可直接推得 n0 = n2 + 1。"
+        }
+      ]
+    },
+    {
+      "id": "QZ002",
+      "courseId": "CS201",
+      "title": "第二章随堂测验：栈、队列与字符串匹配",
+      "description": "检验链队列、栈应用与 KMP 算法复杂度掌握情况。",
+      "durationMinutes": 10,
+      "deadline": "2027-02-28T23:59",
+      "published": true,
+      "teacherId": "T001",
+      "createdAt": "2026-10-08 09:00",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "prompt": "带尾指针的链队列执行入队和出队的时间复杂度分别是？",
+          "options": [
+            "O(1) 和 O(1)",
+            "O(1) 和 O(n)",
+            "O(n) 和 O(1)",
+            "O(n) 和 O(n)"
+          ],
+          "answer": [
+            0
+          ],
+          "points": 40,
+          "explanation": "维护 head 和 tail 指针即可在队尾 O(1) 入队、队首 O(1) 出队。"
+        },
+        {
+          "id": "q2",
+          "type": "multiple",
+          "prompt": "关于 KMP 字符串匹配算法，说法正确的有？（多选）",
+          "options": [
+            "主串指针无需回溯",
+            "利用部分匹配表（LPS/next）跳过重复比较",
+            "最坏时间复杂度为 O(n + m)",
+            "只能匹配纯 ASCII 字符"
+          ],
+          "answer": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "KMP 利用前缀函数避免主串指针回退，支持 Unicode，最坏复杂度 O(n + m)。"
+        },
+        {
+          "id": "q3",
+          "type": "judge",
+          "prompt": "判断：稳定归并排序在遇到相等关键字时，不会改变原有元素的相对次序。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": [
+            0
+          ],
+          "points": 20,
+          "explanation": "归并阶段采用 <= 优先取左侧元素即可严格保持稳定性。"
+        }
+      ]
+    },
+    {
+      "id": "QZ003",
+      "courseId": "CS101",
+      "title": "程序设计基础随堂小测",
+      "description": "考查循环控制、函数作用域与基础复杂度概念。",
+      "durationMinutes": 10,
+      "deadline": "2027-02-28T23:59",
+      "published": true,
+      "teacherId": "T002",
+      "createdAt": "2026-10-11 10:00",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "prompt": "以下哪种时间复杂度在数据规模增大时增长最慢？",
+          "options": [
+            "O(n^2)",
+            "O(n log n)",
+            "O(n)",
+            "O(log n)"
+          ],
+          "answer": [
+            3
+          ],
+          "points": 50,
+          "explanation": "对数级 O(log n) 增长最慢，例如二分查找。"
+        },
+        {
+          "id": "q2",
+          "type": "judge",
+          "prompt": "判断：递归函数必须包含明确的基准终止条件，否则会导致栈溢出。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": [
+            0
+          ],
+          "points": 50,
+          "explanation": "缺少终止条件会无限压栈直至触发 RecursionError / StackOverflow。"
+        }
+      ]
+    }
+  ],
+  "quizAttempts": [
+    {
+      "id": "QZ001:20240002",
+      "quizId": "QZ001",
+      "courseId": "CS201",
+      "studentId": "20240002",
+      "answers": {
+        "q1": [
+          1
+        ],
+        "q2": [
+          0
+        ],
+        "q3": [
+          0,
+          1
+        ],
+        "q4": [
+          0
+        ]
+      },
+      "score": 45,
+      "maxScore": 100,
+      "percent": 45.0,
+      "submittedAt": "2026-10-13 10:25",
+      "details": [
+        {
+          "questionId": "q1",
+          "correct": true,
+          "earned": 25,
+          "points": 25
+        },
+        {
+          "questionId": "q2",
+          "correct": false,
+          "earned": 0,
+          "points": 25
+        },
+        {
+          "questionId": "q3",
+          "correct": false,
+          "earned": 0,
+          "points": 30
+        },
+        {
+          "questionId": "q4",
+          "correct": true,
+          "earned": 20,
+          "points": 20
+        }
+      ]
+    },
+    {
+      "id": "QZ001:20240003",
+      "quizId": "QZ001",
+      "courseId": "CS201",
+      "studentId": "20240003",
+      "answers": {
+        "q1": [
+          1
+        ],
+        "q2": [
+          1
+        ],
+        "q3": [
+          0,
+          1,
+          2
+        ],
+        "q4": [
+          0
+        ]
+      },
+      "score": 100,
+      "maxScore": 100,
+      "percent": 100.0,
+      "submittedAt": "2026-10-13 10:25",
+      "details": [
+        {
+          "questionId": "q1",
+          "correct": true,
+          "earned": 25,
+          "points": 25
+        },
+        {
+          "questionId": "q2",
+          "correct": true,
+          "earned": 25,
+          "points": 25
+        },
+        {
+          "questionId": "q3",
+          "correct": true,
+          "earned": 30,
+          "points": 30
+        },
+        {
+          "questionId": "q4",
+          "correct": true,
+          "earned": 20,
+          "points": 20
+        }
+      ]
+    },
+    {
+      "id": "QZ001:20240004",
+      "quizId": "QZ001",
+      "courseId": "CS201",
+      "studentId": "20240004",
+      "answers": {
+        "q1": [
+          1
+        ],
+        "q2": [
+          1
+        ],
+        "q3": [
+          0,
+          1,
+          2
+        ],
+        "q4": [
+          0
+        ]
+      },
+      "score": 100,
+      "maxScore": 100,
+      "percent": 100.0,
+      "submittedAt": "2026-10-13 10:25",
+      "details": [
+        {
+          "questionId": "q1",
+          "correct": true,
+          "earned": 25,
+          "points": 25
+        },
+        {
+          "questionId": "q2",
+          "correct": true,
+          "earned": 25,
+          "points": 25
+        },
+        {
+          "questionId": "q3",
+          "correct": true,
+          "earned": 30,
+          "points": 30
+        },
+        {
+          "questionId": "q4",
+          "correct": true,
+          "earned": 20,
+          "points": 20
+        }
+      ]
+    },
+    {
+      "id": "QZ001:20240005",
+      "quizId": "QZ001",
+      "courseId": "CS201",
+      "studentId": "20240005",
+      "answers": {
+        "q1": [
+          1
+        ],
+        "q2": [
+          1
+        ],
+        "q3": [
+          0,
+          1
+        ],
+        "q4": [
+          0
+        ]
+      },
+      "score": 70,
+      "maxScore": 100,
+      "percent": 70.0,
+      "submittedAt": "2026-10-13 10:25",
+      "details": [
+        {
+          "questionId": "q1",
+          "correct": true,
+          "earned": 25,
+          "points": 25
+        },
+        {
+          "questionId": "q2",
+          "correct": true,
+          "earned": 25,
+          "points": 25
+        },
+        {
+          "questionId": "q3",
+          "correct": false,
+          "earned": 0,
+          "points": 30
+        },
+        {
+          "questionId": "q4",
+          "correct": true,
+          "earned": 20,
+          "points": 20
+        }
+      ]
+    },
+    {
+      "id": "QZ001:20240006",
+      "quizId": "QZ001",
+      "courseId": "CS201",
+      "studentId": "20240006",
+      "answers": {
+        "q1": [
+          1
+        ],
+        "q2": [
+          0
+        ],
+        "q3": [
+          0,
+          1,
+          2
+        ],
+        "q4": [
+          0
+        ]
+      },
+      "score": 75,
+      "maxScore": 100,
+      "percent": 75.0,
+      "submittedAt": "2026-10-13 10:25",
+      "details": [
+        {
+          "questionId": "q1",
+          "correct": true,
+          "earned": 25,
+          "points": 25
+        },
+        {
+          "questionId": "q2",
+          "correct": false,
+          "earned": 0,
+          "points": 25
+        },
+        {
+          "questionId": "q3",
+          "correct": true,
+          "earned": 30,
+          "points": 30
+        },
+        {
+          "questionId": "q4",
+          "correct": true,
+          "earned": 20,
+          "points": 20
+        }
+      ]
+    },
+    {
+      "id": "QZ001:20240007",
+      "quizId": "QZ001",
+      "courseId": "CS201",
+      "studentId": "20240007",
+      "answers": {
+        "q1": [
+          1
+        ],
+        "q2": [
+          1
+        ],
+        "q3": [
+          0,
+          1,
+          2
+        ],
+        "q4": [
+          0
+        ]
+      },
+      "score": 100,
+      "maxScore": 100,
+      "percent": 100.0,
+      "submittedAt": "2026-10-13 10:25",
+      "details": [
+        {
+          "questionId": "q1",
+          "correct": true,
+          "earned": 25,
+          "points": 25
+        },
+        {
+          "questionId": "q2",
+          "correct": true,
+          "earned": 25,
+          "points": 25
+        },
+        {
+          "questionId": "q3",
+          "correct": true,
+          "earned": 30,
+          "points": 30
+        },
+        {
+          "questionId": "q4",
+          "correct": true,
+          "earned": 20,
+          "points": 20
+        }
+      ]
+    },
+    {
+      "id": "QZ001:20240008",
+      "quizId": "QZ001",
+      "courseId": "CS201",
+      "studentId": "20240008",
+      "answers": {
+        "q1": [
+          1
+        ],
+        "q2": [
+          1
+        ],
+        "q3": [
+          0,
+          1
+        ],
+        "q4": [
+          0
+        ]
+      },
+      "score": 70,
+      "maxScore": 100,
+      "percent": 70.0,
+      "submittedAt": "2026-10-13 10:25",
+      "details": [
+        {
+          "questionId": "q1",
+          "correct": true,
+          "earned": 25,
+          "points": 25
+        },
+        {
+          "questionId": "q2",
+          "correct": true,
+          "earned": 25,
+          "points": 25
+        },
+        {
+          "questionId": "q3",
+          "correct": false,
+          "earned": 0,
+          "points": 30
+        },
+        {
+          "questionId": "q4",
+          "correct": true,
+          "earned": 20,
+          "points": 20
+        }
+      ]
+    },
+    {
+      "id": "QZ001:20240009",
+      "quizId": "QZ001",
+      "courseId": "CS201",
+      "studentId": "20240009",
+      "answers": {
+        "q1": [
+          1
+        ],
+        "q2": [
+          1
+        ],
+        "q3": [
+          0,
+          1,
+          2
+        ],
+        "q4": [
+          0
+        ]
+      },
+      "score": 100,
+      "maxScore": 100,
+      "percent": 100.0,
+      "submittedAt": "2026-10-13 10:25",
+      "details": [
+        {
+          "questionId": "q1",
+          "correct": true,
+          "earned": 25,
+          "points": 25
+        },
+        {
+          "questionId": "q2",
+          "correct": true,
+          "earned": 25,
+          "points": 25
+        },
+        {
+          "questionId": "q3",
+          "correct": true,
+          "earned": 30,
+          "points": 30
+        },
+        {
+          "questionId": "q4",
+          "correct": true,
+          "earned": 20,
+          "points": 20
+        }
+      ]
+    },
+    {
+      "id": "QZ001:20240010",
+      "quizId": "QZ001",
+      "courseId": "CS201",
+      "studentId": "20240010",
+      "answers": {
+        "q1": [
+          1
+        ],
+        "q2": [
+          0
+        ],
+        "q3": [
+          0,
+          1,
+          2
+        ],
+        "q4": [
+          0
+        ]
+      },
+      "score": 75,
+      "maxScore": 100,
+      "percent": 75.0,
+      "submittedAt": "2026-10-13 10:25",
+      "details": [
+        {
+          "questionId": "q1",
+          "correct": true,
+          "earned": 25,
+          "points": 25
+        },
+        {
+          "questionId": "q2",
+          "correct": false,
+          "earned": 0,
+          "points": 25
+        },
+        {
+          "questionId": "q3",
+          "correct": true,
+          "earned": 30,
+          "points": 30
+        },
+        {
+          "questionId": "q4",
+          "correct": true,
+          "earned": 20,
+          "points": 20
+        }
+      ]
+    },
+    {
+      "id": "QZ001:20240011",
+      "quizId": "QZ001",
+      "courseId": "CS201",
+      "studentId": "20240011",
+      "answers": {
+        "q1": [
+          1
+        ],
+        "q2": [
+          1
+        ],
+        "q3": [
+          0,
+          1
+        ],
+        "q4": [
+          0
+        ]
+      },
+      "score": 70,
+      "maxScore": 100,
+      "percent": 70.0,
+      "submittedAt": "2026-10-13 10:25",
+      "details": [
+        {
+          "questionId": "q1",
+          "correct": true,
+          "earned": 25,
+          "points": 25
+        },
+        {
+          "questionId": "q2",
+          "correct": true,
+          "earned": 25,
+          "points": 25
+        },
+        {
+          "questionId": "q3",
+          "correct": false,
+          "earned": 0,
+          "points": 30
+        },
+        {
+          "questionId": "q4",
+          "correct": true,
+          "earned": 20,
+          "points": 20
+        }
+      ]
+    },
+    {
+      "id": "QZ001:20240012",
+      "quizId": "QZ001",
+      "courseId": "CS201",
+      "studentId": "20240012",
+      "answers": {
+        "q1": [
+          1
+        ],
+        "q2": [
+          1
+        ],
+        "q3": [
+          0,
+          1,
+          2
+        ],
+        "q4": [
+          0
+        ]
+      },
+      "score": 100,
+      "maxScore": 100,
+      "percent": 100.0,
+      "submittedAt": "2026-10-13 10:25",
+      "details": [
+        {
+          "questionId": "q1",
+          "correct": true,
+          "earned": 25,
+          "points": 25
+        },
+        {
+          "questionId": "q2",
+          "correct": true,
+          "earned": 25,
+          "points": 25
+        },
+        {
+          "questionId": "q3",
+          "correct": true,
+          "earned": 30,
+          "points": 30
+        },
+        {
+          "questionId": "q4",
+          "correct": true,
+          "earned": 20,
+          "points": 20
+        }
+      ]
+    },
+    {
+      "id": "QZ001:20240013",
+      "quizId": "QZ001",
+      "courseId": "CS201",
+      "studentId": "20240013",
+      "answers": {
+        "q1": [
+          1
+        ],
+        "q2": [
+          1
+        ],
+        "q3": [
+          0,
+          1,
+          2
+        ],
+        "q4": [
+          0
+        ]
+      },
+      "score": 100,
+      "maxScore": 100,
+      "percent": 100.0,
+      "submittedAt": "2026-10-13 10:25",
+      "details": [
+        {
+          "questionId": "q1",
+          "correct": true,
+          "earned": 25,
+          "points": 25
+        },
+        {
+          "questionId": "q2",
+          "correct": true,
+          "earned": 25,
+          "points": 25
+        },
+        {
+          "questionId": "q3",
+          "correct": true,
+          "earned": 30,
+          "points": 30
+        },
+        {
+          "questionId": "q4",
+          "correct": true,
+          "earned": 20,
+          "points": 20
+        }
+      ]
+    },
+    {
+      "id": "QZ002:20240001",
+      "quizId": "QZ002",
+      "courseId": "CS201",
+      "studentId": "20240001",
+      "answers": {
+        "q1": [
+          0
+        ],
+        "q2": [
+          0,
+          1,
+          2
+        ],
+        "q3": [
+          0
+        ]
+      },
+      "score": 100,
+      "maxScore": 100,
+      "percent": 100.0,
+      "submittedAt": "2026-10-09 11:10",
+      "details": [
+        {
+          "questionId": "q1",
+          "correct": true,
+          "earned": 40,
+          "points": 40
+        },
+        {
+          "questionId": "q2",
+          "correct": true,
+          "earned": 40,
+          "points": 40
+        },
+        {
+          "questionId": "q3",
+          "correct": true,
+          "earned": 20,
+          "points": 20
+        }
+      ]
+    },
+    {
+      "id": "QZ002:20240002",
+      "quizId": "QZ002",
+      "courseId": "CS201",
+      "studentId": "20240002",
+      "answers": {
+        "q1": [
+          0
+        ],
+        "q2": [
+          0,
+          1,
+          2
+        ],
+        "q3": [
+          0
+        ]
+      },
+      "score": 100,
+      "maxScore": 100,
+      "percent": 100.0,
+      "submittedAt": "2026-10-09 11:10",
+      "details": [
+        {
+          "questionId": "q1",
+          "correct": true,
+          "earned": 40,
+          "points": 40
+        },
+        {
+          "questionId": "q2",
+          "correct": true,
+          "earned": 40,
+          "points": 40
+        },
+        {
+          "questionId": "q3",
+          "correct": true,
+          "earned": 20,
+          "points": 20
+        }
+      ]
+    },
+    {
+      "id": "QZ002:20240003",
+      "quizId": "QZ002",
+      "courseId": "CS201",
+      "studentId": "20240003",
+      "answers": {
+        "q1": [
+          0
+        ],
+        "q2": [
+          0,
+          1
+        ],
+        "q3": [
+          0
+        ]
+      },
+      "score": 60,
+      "maxScore": 100,
+      "percent": 60.0,
+      "submittedAt": "2026-10-09 11:10",
+      "details": [
+        {
+          "questionId": "q1",
+          "correct": true,
+          "earned": 40,
+          "points": 40
+        },
+        {
+          "questionId": "q2",
+          "correct": false,
+          "earned": 0,
+          "points": 40
+        },
+        {
+          "questionId": "q3",
+          "correct": true,
+          "earned": 20,
+          "points": 20
+        }
+      ]
+    },
+    {
+      "id": "QZ002:20240004",
+      "quizId": "QZ002",
+      "courseId": "CS201",
+      "studentId": "20240004",
+      "answers": {
+        "q1": [
+          0
+        ],
+        "q2": [
+          0,
+          1,
+          2
+        ],
+        "q3": [
+          0
+        ]
+      },
+      "score": 100,
+      "maxScore": 100,
+      "percent": 100.0,
+      "submittedAt": "2026-10-09 11:10",
+      "details": [
+        {
+          "questionId": "q1",
+          "correct": true,
+          "earned": 40,
+          "points": 40
+        },
+        {
+          "questionId": "q2",
+          "correct": true,
+          "earned": 40,
+          "points": 40
+        },
+        {
+          "questionId": "q3",
+          "correct": true,
+          "earned": 20,
+          "points": 20
+        }
+      ]
+    },
+    {
+      "id": "QZ002:20240005",
+      "quizId": "QZ002",
+      "courseId": "CS201",
+      "studentId": "20240005",
+      "answers": {
+        "q1": [
+          0
+        ],
+        "q2": [
+          0,
+          1
+        ],
+        "q3": [
+          0
+        ]
+      },
+      "score": 60,
+      "maxScore": 100,
+      "percent": 60.0,
+      "submittedAt": "2026-10-09 11:10",
+      "details": [
+        {
+          "questionId": "q1",
+          "correct": true,
+          "earned": 40,
+          "points": 40
+        },
+        {
+          "questionId": "q2",
+          "correct": false,
+          "earned": 0,
+          "points": 40
+        },
+        {
+          "questionId": "q3",
+          "correct": true,
+          "earned": 20,
+          "points": 20
+        }
+      ]
+    },
+    {
+      "id": "QZ002:20240006",
+      "quizId": "QZ002",
+      "courseId": "CS201",
+      "studentId": "20240006",
+      "answers": {
+        "q1": [
+          0
+        ],
+        "q2": [
+          0,
+          1,
+          2
+        ],
+        "q3": [
+          0
+        ]
+      },
+      "score": 100,
+      "maxScore": 100,
+      "percent": 100.0,
+      "submittedAt": "2026-10-09 11:10",
+      "details": [
+        {
+          "questionId": "q1",
+          "correct": true,
+          "earned": 40,
+          "points": 40
+        },
+        {
+          "questionId": "q2",
+          "correct": true,
+          "earned": 40,
+          "points": 40
+        },
+        {
+          "questionId": "q3",
+          "correct": true,
+          "earned": 20,
+          "points": 20
+        }
+      ]
+    },
+    {
+      "id": "QZ002:20240007",
+      "quizId": "QZ002",
+      "courseId": "CS201",
+      "studentId": "20240007",
+      "answers": {
+        "q1": [
+          0
+        ],
+        "q2": [
+          0,
+          1
+        ],
+        "q3": [
+          0
+        ]
+      },
+      "score": 60,
+      "maxScore": 100,
+      "percent": 60.0,
+      "submittedAt": "2026-10-09 11:10",
+      "details": [
+        {
+          "questionId": "q1",
+          "correct": true,
+          "earned": 40,
+          "points": 40
+        },
+        {
+          "questionId": "q2",
+          "correct": false,
+          "earned": 0,
+          "points": 40
+        },
+        {
+          "questionId": "q3",
+          "correct": true,
+          "earned": 20,
+          "points": 20
+        }
+      ]
+    },
+    {
+      "id": "QZ002:20240008",
+      "quizId": "QZ002",
+      "courseId": "CS201",
+      "studentId": "20240008",
+      "answers": {
+        "q1": [
+          0
+        ],
+        "q2": [
+          0,
+          1,
+          2
+        ],
+        "q3": [
+          0
+        ]
+      },
+      "score": 100,
+      "maxScore": 100,
+      "percent": 100.0,
+      "submittedAt": "2026-10-09 11:10",
+      "details": [
+        {
+          "questionId": "q1",
+          "correct": true,
+          "earned": 40,
+          "points": 40
+        },
+        {
+          "questionId": "q2",
+          "correct": true,
+          "earned": 40,
+          "points": 40
+        },
+        {
+          "questionId": "q3",
+          "correct": true,
+          "earned": 20,
+          "points": 20
+        }
+      ]
+    },
+    {
+      "id": "QZ002:20240009",
+      "quizId": "QZ002",
+      "courseId": "CS201",
+      "studentId": "20240009",
+      "answers": {
+        "q1": [
+          0
+        ],
+        "q2": [
+          0,
+          1
+        ],
+        "q3": [
+          0
+        ]
+      },
+      "score": 60,
+      "maxScore": 100,
+      "percent": 60.0,
+      "submittedAt": "2026-10-09 11:10",
+      "details": [
+        {
+          "questionId": "q1",
+          "correct": true,
+          "earned": 40,
+          "points": 40
+        },
+        {
+          "questionId": "q2",
+          "correct": false,
+          "earned": 0,
+          "points": 40
+        },
+        {
+          "questionId": "q3",
+          "correct": true,
+          "earned": 20,
+          "points": 20
+        }
+      ]
+    },
+    {
+      "id": "QZ002:20240010",
+      "quizId": "QZ002",
+      "courseId": "CS201",
+      "studentId": "20240010",
+      "answers": {
+        "q1": [
+          0
+        ],
+        "q2": [
+          0,
+          1,
+          2
+        ],
+        "q3": [
+          0
+        ]
+      },
+      "score": 100,
+      "maxScore": 100,
+      "percent": 100.0,
+      "submittedAt": "2026-10-09 11:10",
+      "details": [
+        {
+          "questionId": "q1",
+          "correct": true,
+          "earned": 40,
+          "points": 40
+        },
+        {
+          "questionId": "q2",
+          "correct": true,
+          "earned": 40,
+          "points": 40
+        },
+        {
+          "questionId": "q3",
+          "correct": true,
+          "earned": 20,
+          "points": 20
+        }
+      ]
+    },
+    {
+      "id": "QZ002:20240011",
+      "quizId": "QZ002",
+      "courseId": "CS201",
+      "studentId": "20240011",
+      "answers": {
+        "q1": [
+          0
+        ],
+        "q2": [
+          0,
+          1
+        ],
+        "q3": [
+          0
+        ]
+      },
+      "score": 60,
+      "maxScore": 100,
+      "percent": 60.0,
+      "submittedAt": "2026-10-09 11:10",
+      "details": [
+        {
+          "questionId": "q1",
+          "correct": true,
+          "earned": 40,
+          "points": 40
+        },
+        {
+          "questionId": "q2",
+          "correct": false,
+          "earned": 0,
+          "points": 40
+        },
+        {
+          "questionId": "q3",
+          "correct": true,
+          "earned": 20,
+          "points": 20
+        }
+      ]
+    },
+    {
+      "id": "QZ002:20240012",
+      "quizId": "QZ002",
+      "courseId": "CS201",
+      "studentId": "20240012",
+      "answers": {
+        "q1": [
+          0
+        ],
+        "q2": [
+          0,
+          1,
+          2
+        ],
+        "q3": [
+          0
+        ]
+      },
+      "score": 100,
+      "maxScore": 100,
+      "percent": 100.0,
+      "submittedAt": "2026-10-09 11:10",
+      "details": [
+        {
+          "questionId": "q1",
+          "correct": true,
+          "earned": 40,
+          "points": 40
+        },
+        {
+          "questionId": "q2",
+          "correct": true,
+          "earned": 40,
+          "points": 40
+        },
+        {
+          "questionId": "q3",
+          "correct": true,
+          "earned": 20,
+          "points": 20
+        }
+      ]
+    },
+    {
+      "id": "QZ002:20240013",
+      "quizId": "QZ002",
+      "courseId": "CS201",
+      "studentId": "20240013",
+      "answers": {
+        "q1": [
+          0
+        ],
+        "q2": [
+          0,
+          1
+        ],
+        "q3": [
+          0
+        ]
+      },
+      "score": 60,
+      "maxScore": 100,
+      "percent": 60.0,
+      "submittedAt": "2026-10-09 11:10",
+      "details": [
+        {
+          "questionId": "q1",
+          "correct": true,
+          "earned": 40,
+          "points": 40
+        },
+        {
+          "questionId": "q2",
+          "correct": false,
+          "earned": 0,
+          "points": 40
+        },
+        {
+          "questionId": "q3",
+          "correct": true,
+          "earned": 20,
+          "points": 20
+        }
+      ]
+    },
+    {
+      "id": "QZ002:20240014",
+      "quizId": "QZ002",
+      "courseId": "CS201",
+      "studentId": "20240014",
+      "answers": {
+        "q1": [
+          0
+        ],
+        "q2": [
+          0,
+          1,
+          2
+        ],
+        "q3": [
+          0
+        ]
+      },
+      "score": 100,
+      "maxScore": 100,
+      "percent": 100.0,
+      "submittedAt": "2026-10-09 11:10",
+      "details": [
+        {
+          "questionId": "q1",
+          "correct": true,
+          "earned": 40,
+          "points": 40
+        },
+        {
+          "questionId": "q2",
+          "correct": true,
+          "earned": 40,
+          "points": 40
+        },
+        {
+          "questionId": "q3",
+          "correct": true,
+          "earned": 20,
+          "points": 20
+        }
+      ]
+    },
+    {
+      "id": "QZ002:20240015",
+      "quizId": "QZ002",
+      "courseId": "CS201",
+      "studentId": "20240015",
+      "answers": {
+        "q1": [
+          0
+        ],
+        "q2": [
+          0,
+          1
+        ],
+        "q3": [
+          0
+        ]
+      },
+      "score": 60,
+      "maxScore": 100,
+      "percent": 60.0,
+      "submittedAt": "2026-10-09 11:10",
+      "details": [
+        {
+          "questionId": "q1",
+          "correct": true,
+          "earned": 40,
+          "points": 40
+        },
+        {
+          "questionId": "q2",
+          "correct": false,
+          "earned": 0,
+          "points": 40
+        },
+        {
+          "questionId": "q3",
+          "correct": true,
+          "earned": 20,
+          "points": 20
+        }
+      ]
+    }
+  ],
+  "leaveRequests": [
+    {
+      "id": "LV001",
+      "studentId": "20240007",
+      "mode": "course",
+      "courseId": "CS201",
+      "courseIds": [
+        "CS201"
+      ],
+      "startDate": "2026-10-13",
+      "endDate": "2026-10-13",
+      "days": 1,
+      "sessionCount": 1,
+      "type": "病假",
+      "reason": "突发急性肠胃炎赴校医院输液，申请补办当日病假。",
+      "material": "校医院病假条 #2026-1013",
+      "attachment": null,
+      "stage": "待教师审批",
+      "createdAt": "2026-10-13 18:10",
+      "reviews": [],
+      "affectedRecords": []
+    },
+    {
+      "id": "LV002",
+      "studentId": "20240002",
+      "mode": "range",
+      "courseId": "",
+      "courseIds": [
+        "CS201",
+        "CS101",
+        "CS301"
+      ],
+      "startDate": "2026-10-20",
+      "endDate": "2026-10-23",
+      "days": 4,
+      "sessionCount": 3,
+      "type": "公假",
+      "reason": "代表学院参加省级大学生程序设计竞赛封闭集训（4 天长假，需教务终审）。",
+      "material": "学院参赛公函 #CS-2026-08",
+      "attachment": null,
+      "stage": "待教务终审",
+      "createdAt": "2026-10-18 14:00",
+      "reviews": [
+        {
+          "by": "T001",
+          "byName": "陈明",
+          "role": "teacher",
+          "time": "2026-10-18 16:30",
+          "decision": "通过",
+          "opinion": "已核对参赛名单，同意转教务终审。"
+        }
+      ],
+      "affectedRecords": []
+    },
+    {
+      "id": "LV003",
+      "studentId": "20240001",
+      "mode": "course",
+      "courseId": "CS301",
+      "courseIds": [
+        "CS301"
+      ],
+      "startDate": "2026-10-15",
+      "endDate": "2026-10-15",
+      "days": 1,
+      "sessionCount": 1,
+      "type": "公假",
+      "reason": "参加校级学术交流论坛做主题发言。",
+      "material": "学术论坛邀请函 #AC-01",
+      "attachment": null,
+      "stage": "已通过",
+      "createdAt": "2026-10-14 09:00",
+      "reviews": [
+        {
+          "by": "T001",
+          "byName": "陈明",
+          "role": "teacher",
+          "time": "2026-10-14 11:20",
+          "decision": "通过",
+          "opinion": "准假，考勤已自动同步为请假。"
+        }
+      ],
+      "affectedRecords": [
+        {
+          "courseId": "CS301",
+          "date": "2026-10-15",
+          "previousStatus": "",
+          "newStatus": "请假"
+        }
+      ]
+    }
+  ],
+  "gradeAppeals": [
+    {
+      "id": "GA001",
+      "courseId": "CS201",
+      "studentId": "20240003",
+      "field": "final",
+      "oldScore": 82.0,
+      "proposedScore": null,
+      "reason": "期末卷第四题图遍历代码逻辑完整，申请复核卷面合分是否有遗漏。",
+      "stage": "待教师核查",
+      "createdAt": "2026-10-16 10:20",
+      "reviews": []
+    },
+    {
+      "id": "GA002",
+      "courseId": "CS101",
+      "studentId": "20240004",
+      "field": "midterm",
+      "oldScore": 92.0,
+      "proposedScore": 95.0,
+      "reason": "期中编程题边界测试用例已通过，申请复核评分细则。",
+      "stage": "待教务终审",
+      "createdAt": "2026-10-15 15:40",
+      "reviews": [
+        {
+          "by": "T001",
+          "byName": "陈明",
+          "role": "teacher",
+          "time": "2026-10-16 09:10",
+          "decision": "建议改分",
+          "opinion": "复查试卷第 3 题确有 3 分合分漏计，建议更正。",
+          "proposedScore": 95.0
+        }
+      ]
+    }
+  ],
+  "warningCases": [
+    {
+      "id": "WRN001",
+      "studentId": "20240007",
+      "level": "橙色预警",
+      "riskScore": 40.0,
+      "reason": "累计缺勤 1 次且存在较重不良记录（严重度 2），启动阶段性学业帮扶。",
+      "mentorId": "T001",
+      "stage": "待签收",
+      "issuedBy": "教务管理员",
+      "issuedAt": "2026-10-14 09:30",
+      "ackAt": "",
+      "ackNote": "",
+      "logs": [],
+      "resolveRequestedAt": "",
+      "resolveRequestNote": "",
+      "resolvedAt": "",
+      "resolveNote": ""
+    },
+    {
+      "id": "WRN002",
+      "studentId": "20240019",
+      "level": "红色重点帮扶",
+      "riskScore": 52.0,
+      "reason": "存在缺勤记录且《数据库原理》正考缺考需重修，纳入重点学业帮扶跟踪。",
+      "mentorId": "T001",
+      "stage": "帮扶中",
+      "issuedBy": "教务管理员",
+      "issuedAt": "2026-10-14 10:00",
+      "ackAt": "2026-10-14 14:20",
+      "ackNote": "已了解学业风险，本周起按时出勤并完成数据库重修复习计划。",
+      "logs": [
+        {
+          "time": "2026-10-16 16:00",
+          "by": "T001",
+          "byName": "陈明",
+          "method": "面对面约谈",
+          "summary": "梳理了前三章知识点薄弱项，确认重修跟班学习计划。",
+          "plan": "每周五提交 2 道 SQL 综合题练习，连续三周保持全勤后评估解除预警。"
+        }
+      ],
+      "resolveRequestedAt": "",
+      "resolveRequestNote": "",
+      "resolvedAt": "",
+      "resolveNote": ""
+    }
+  ],
+  "retakeCases": [
+    {
+      "id": "CS301:20240019",
+      "courseId": "CS301",
+      "studentId": "20240019",
+      "reason": "正考缺考（须重修）",
+      "mode": "跟班重修",
+      "targetCourseId": "CS25-3",
+      "stage": "待审核",
+      "appliedAt": "2026-10-18 11:00",
+      "reviews": [],
+      "attendance": "",
+      "regular": null,
+      "paper": null,
+      "recorded": null,
+      "effective": null,
+      "gradedBy": "",
+      "publishedAt": ""
+    }
+  ],
   "audit": [
     {
       "id": "LOG001",
       "time": "2026-10-12 10:00",
       "actor": "系统",
       "action": "初始化演示数据",
-      "detail": "600 名学生 · 20 个班 · 30 名教师 · 60 个教学班次"
+      "detail": "600 名学生 · 20 个班 · 30 名教师 · 60 必修 + 6 选修 · 全教学教务闭环演示数据"
     }
   ]
 }
